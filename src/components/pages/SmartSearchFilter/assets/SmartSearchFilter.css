@@ -1,0 +1,7 @@
+/*
+ * Prevents table overflow and adds a scrollbar
+*/
+.gbu-table-container .oj-sp-collection-container-main-panel {
+  width: 100%;
+  overflow: auto;
+}

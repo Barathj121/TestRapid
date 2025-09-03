@@ -1,0 +1,93 @@
+stages:
+  - install
+  - lint
+  - build
+  - test
+  - publish
+variables:
+  CLOUDLAB_TAG: barnyard
+  DOCKER_IMG_TAG: rapid-138
+  DOCKER_IMG: cdsui-dev-local.dockerhub-phx.oci.oraclecorp.com/nodejstschrome:${DOCKER_IMG_TAG}
+
+before_script:
+  - export HTTPS_PROXY=http://www-proxy.us.oracle.com:80
+  - export HTTP_PROXY=http://www-proxy.us.oracle.com:80
+  - export http_proxy=http://www-proxy.us.oracle.com:80
+  - export https_proxy=http://www-proxy.us.oracle.com:80
+  - export no_proxy=localhost,127.0.0.1,.us.oracle.com,.oraclevcn.com,oraclecloud.com,phx.ocir.io
+  - export NO_PROXY=localhost,127.0.0.1,.us.oracle.com,.oraclevcn.com,oraclecloud.com,phx.ocir.io
+  - git config user.email $GITLAB_USER_EMAIL
+  - git config user.name $GITLAB_USER_EMAIL
+npm_install_dependencies:
+  stage: install
+  image: cdsui-dev-local.dockerhub-phx.oci.oraclecorp.com/nodejstschrome:${DOCKER_IMG_TAG}
+  tags:
+    - ${CLOUDLAB_TAG}
+  script:
+    - npm ci
+    - npm run restore
+lint:
+  stage: lint
+  image: cdsui-dev-local.dockerhub-phx.oci.oraclecorp.com/nodejstschrome:${DOCKER_IMG_TAG}
+  tags:
+    - ${CLOUDLAB_TAG}
+  script:
+    - npm ci
+    - npm run restore
+    - npm run lint
+build:
+  stage: build
+  image: cdsui-dev-local.dockerhub-phx.oci.oraclecorp.com/nodejstschrome:${DOCKER_IMG_TAG}
+  tags:
+    - ${CLOUDLAB_TAG}
+  script:
+    - npm ci
+    - npm run restore
+    - npm run build
+unit_test_sonar_analysis:
+  stage: test
+  image: cdsui-dev-local.dockerhub-phx.oci.oraclecorp.com/nodejstschrome:${DOCKER_IMG_TAG}
+  tags:
+    - ${CLOUDLAB_TAG}
+  script:
+    - npm ci
+    - npm run restore
+    - npm run build
+    - npm run test:unit:coverage
+    - npm run sonar:analysis
+format:
+  stage: test
+  image: cdsui-dev-local.dockerhub-phx.oci.oraclecorp.com/nodejstschrome:${DOCKER_IMG_TAG}
+  tags:
+    - ${CLOUDLAB_TAG}
+  script:
+    - npm ci
+    - npm run restore
+    - npm run format:check
+functional_test:
+  stage: test
+  image: cdsui-dev-local.dockerhub-phx.oci.oraclecorp.com/nodejstschrome:${DOCKER_IMG_TAG}
+  tags:
+    - ${CLOUDLAB_TAG}
+  script:
+    - npm ci
+    - npm run restore
+    - npm run build
+    - npm run test:functional
+  artifacts:
+    name: $CI_JOB_STAGE-$CI_COMMIT_REF_SLUG
+    expire_in: 1 day
+    when: always
+    paths:
+      - mochawesome-report/
+web_docker_publish:
+  stage: publish
+  tags:
+    - ${CLOUDLAB_TAG}
+  script:
+    - npm ci
+    - npm run restore
+    - npm run build
+    - echo ${DOCKER_REGISTRY_PASSWORD} | docker login -u ${DOCKER_REGISTRY_USER} --password-stdin ${DOCKER_REGISTREY_URL}
+    - docker build -t ${DOCKER_REGISTREY_URL}/release-test-v2:${CI_JOB_ID}-${CI_COMMIT_SHORT_SHA} .
+    - docker push ${DOCKER_REGISTREY_URL}/release-test-v2:${CI_JOB_ID}-${CI_COMMIT_SHORT_SHA}

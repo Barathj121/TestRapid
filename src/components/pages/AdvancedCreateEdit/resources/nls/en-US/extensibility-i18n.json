@@ -1,0 +1,22 @@
+{
+  "@@locale": "en-US",
+  "14dd3387-bf35-4b49-a5b2-3a89d2b103b1": "General Information",
+  "componentPalettePanelMainLabel": "Component Palette",
+  "componentPalettePanelSearchTitle": "Search components",
+  "propertiesPanelMainLabel": "Properties",
+  "propertiesPanelSecondaryLabelDefault": "",
+  "toolbarPanelMainLabel": "RAPID Extensibility",
+  "toolbarPanelExitButtonLabel": "Exit",
+  "toolbarPanelExitButtonTitle": "Exit extensibility",
+  "toolbarPanelPublishButtonLabel": "Publish",
+  "toolbarPanelPublishButtonTitle": "Publish changes",
+  "toolbarPanelPreviewButtonLabel": "Preview",
+  "toolbarPanelEditButtonLabel": "Edit",
+  "toolbarPanelEditButtonTitle": "Back to editor",
+  "toolbarPanelPreviewButtonTitle": "Preview changes",
+  "toolbarPanelUndoButtonTitle": "Undo changes",
+  "toolbarPanelRedoButtonTitle": "Redo changes",
+  "propertiesPanelMainDelete": "Delete",
+  "componentPalettePanelControls": "Controls",
+  "propertiesPanelMainNoCustomization": "No property customization available for this field in this mode. Please contact the administrator."
+}

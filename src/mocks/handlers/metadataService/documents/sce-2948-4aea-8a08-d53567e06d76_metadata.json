@@ -1,0 +1,70 @@
+{
+  "displayProperties": [
+    {
+      "default": {
+        "description": "Layout for Form",
+        "layout": {
+          "colspan": 2,
+          "direction": "row",
+          "displayProperties": [
+            "firstName",
+            "middleName",
+            "lastName",
+            "phoneNumber",
+            "address",
+            { "city": { "colspan": 0.5 } },
+            { "state": { "colspan": 0.5 } },
+            { "startDate": { "colspan": 0.5 } },
+            { "endDate": { "colspan": 0.5 } },
+            { "notes": { "colspan": 2, "rows": 3 } }
+          ]
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "labelHint": "Personal Information",
+    "type": "object",
+    "properties": {
+      "firstName": {
+        "labelHint": "First Name",
+        "type": "string",
+        "required": true
+      },
+      "middleName": {
+        "labelHint": "Middle Name",
+        "type": "string"
+      },
+      "lastName": {
+        "labelHint": "Last Name",
+        "type": "string",
+        "required": true
+      },
+      "phoneNumber": {
+        "labelHint": "Phone Number",
+        "required": true
+      },
+      "address": {
+        "labelHint": "Address"
+      },
+      "city": {
+        "labelHint": "City"
+      },
+      "state": {
+        "labelHint": "State"
+      },
+      "startDate": {
+        "type": "date",
+        "labelHint": "Start Date"
+      },
+      "endDate": {
+        "type": "date",
+        "labelHint": "End Date"
+      },
+      "notes": {
+        "labelHint": "Notes",
+        "componentType": "oj-text-area"
+      }
+    }
+  }
+}

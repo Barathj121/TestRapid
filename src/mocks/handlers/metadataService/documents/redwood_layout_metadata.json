@@ -1,0 +1,221 @@
+{
+  "type": "RedwoodLayout",
+  "elements": [
+    {
+      "type": "HeadingSeparatorWidget",
+      "uuid": "809009cc-4ca6-4ee3-97e2-39bd5cf390a4",
+      "elements": [],
+      "options": {
+        "position": 0,
+        "properties": {
+          "translations": {
+            "en-US": {}
+          }
+        },
+        "columnSpan": 4,
+        "text": "Contact information"
+      },
+      "title": "HeadingSeparatorWidget"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/firstName",
+      "options": {
+        "position": 4,
+        "properties": {
+          "translations": {
+            "en-US": {}
+          },
+          "labelEdge": ""
+        },
+        "columnSpan": 2
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/lastName",
+      "options": {
+        "position": 6,
+        "properties": {
+          "translations": {
+            "en-US": {
+              "label": "",
+              "hint": ""
+            }
+          }
+        },
+        "columnSpan": 2
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/workEmail",
+      "options": {
+        "position": 8,
+        "properties": {
+          "translations": {
+            "en-US": {}
+          }
+        },
+        "columnSpan": 2
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/country",
+      "options": {
+        "format": "combobox-one",
+        "position": 10
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/homePhoneNumber",
+      "options": {
+        "position": 11
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/middleName",
+      "options": {
+        "position": 12,
+        "properties": {
+          "translations": {
+            "en-US": {}
+          },
+          "labelHint": ""
+        },
+        "columnSpan": 2
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/title",
+      "options": {
+        "format": "combobox-one",
+        "position": 14
+      }
+    },
+    {
+      "type": "HeadingSeparatorWidget",
+      "uuid": "f5f5624b-0a03-4284-a2ea-91d681b6fb42",
+      "elements": [],
+      "options": {
+        "position": 16,
+        "properties": {
+          "translations": {
+            "en-US": {}
+          }
+        },
+        "columnSpan": 4,
+        "text": "Employment"
+      },
+      "title": "HeadingSeparatorWidget"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/disabilityType",
+      "options": {
+        "format": "combobox-one",
+        "position": 15
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/employmentType",
+      "options": {
+        "format": "radio",
+        "position": 20,
+        "properties": {
+          "translations": {
+            "en-US": {
+              "label": ""
+            }
+          },
+          "labelHint": "Job type ?"
+        },
+        "columnSpan": 2
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/gender",
+      "options": {
+        "format": "radio",
+        "position": 22,
+        "properties": {
+          "translations": {
+            "en-US": {
+              "label": "Gender",
+              "hint": ""
+            }
+          },
+          "labelHint": "Are you authorized to work in the US ?"
+        },
+        "columnSpan": 2
+      }
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/homeAddress",
+      "options": {
+        "format": "multi",
+        "position": 24,
+        "properties": {
+          "translations": {
+            "en-US": {}
+          },
+          "labelHint": "Comments",
+          "labelEdge": "none"
+        },
+        "columnSpan": 4,
+        "direction": "row"
+      }
+    },
+    {
+      "type": "HeadingSeparatorWidget",
+      "uuid": "b99f86e6-cbc0-436b-92d4-0999a43cdca0",
+      "elements": [],
+      "options": {
+        "position": 28,
+        "properties": {
+          "translations": {
+            "en-US": {}
+          }
+        },
+        "columnSpan": 4,
+        "text": "Data privacy"
+      },
+      "title": "HeadingSeparatorWidget"
+    },
+    {
+      "type": "Control",
+      "scope": "#/properties/agreeToDisclose",
+      "options": {
+        "format": "checkbox",
+        "position": 32,
+        "properties": {
+          "translations": {
+            "en-US": {
+              "label": ""
+            }
+          },
+          "labelHint": "",
+          "labelEdge": "none"
+        },
+        "columnSpan": 5
+      }
+    }
+  ],
+  "title": "RedwoodLayout",
+  "options": {
+    "properties": {
+      "translations": {
+        "en-US": {}
+      }
+    },
+    "columns": "4",
+    "rows": "11"
+  }
+}

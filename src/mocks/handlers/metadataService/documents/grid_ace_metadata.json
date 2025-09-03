@@ -1,0 +1,120 @@
+{
+  "type": "RedwoodLayout",
+  "elements": [
+    {
+      "type": "SectionLayout",
+      "title": "SectionLayout",
+      "elements": [
+        {
+          "title": "RedwoodLayout",
+          "type": "RedwoodLayout",
+          "options": {
+            "columns": 3,
+            "rows": 5
+          },
+          "elements": [
+            {
+              "type": "Control",
+              "scope": "#/properties/RequisitioningBU",
+              "options": {
+                "position": 3,
+                "properties": {
+                  "labelHint": ""
+                },
+                "colspan": 1,
+                "rowSpan": "1"
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/PreparerId",
+              "options": {
+                "position": 4,
+                "properties": {
+                  "labelHint": 0
+                },
+                "colspan": 1,
+                "rowSpan": "1"
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/ExternallyManagedFlag",
+              "options": {
+                "position": 5,
+                "colspan": 1,
+                "rowSpan": "1",
+                "properties": {
+                  "labelHint": ""
+                }
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/Description",
+              "options": {
+                "position": 6,
+                "properties": {},
+                "colspan": 1,
+                "rowSpan": "1"
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/ApprovedById",
+              "options": {
+                "position": 7,
+                "properties": {},
+                "colspan": 1,
+                "rowSpan": "1"
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/RequisitioningBUId",
+              "options": {
+                "position": 8,
+                "properties": {
+                  "labelHint": ""
+                },
+                "colspan": 1,
+                "rowSpan": "1"
+              }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/Preparer",
+              "options": { "position": 9, "colspan": 1 }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/PreparerEmail",
+              "options": { "position": 10, "colspan": 1 }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/DocumentStatus",
+              "options": { "format": "combobox-one", "position": 11, "colspan": 1 }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/ApprovedDate",
+              "options": { "format": "date", "position": 12, "colspan": 1 }
+            },
+            {
+              "type": "Control",
+              "scope": "#/properties/FunctionalCurrencyCode",
+              "options": { "format": "combobox-one", "position": 13, "columnSpan": 1 }
+            }
+          ]
+        }
+      ],
+      "options": { "columnSpan": 3, "position": 0, "translateLabel": "General Information", "rowSpan": 1 }
+    }
+  ],
+  "options": {
+    "rows": 1,
+    "columns": 3
+  },
+  "title": "RedwoodLayout"
+}

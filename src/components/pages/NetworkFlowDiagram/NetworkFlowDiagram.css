@@ -1,0 +1,13 @@
+.network-flow-diagram-section {
+  height: 100vh;
+}
+.network-flow-diagram-container {
+  height: 90%;
+}
+
+.demo-page-font-color {
+  color: grey;
+}
+.demo-page-font-style {
+  font-style: 24;
+}

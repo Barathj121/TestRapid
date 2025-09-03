@@ -1,0 +1,22 @@
+oj-sp-detail-panel .oj-sp-detail-panel-template-table oj-table,
+oj-sp-collection-detail-page oj-sp-detail-panel .oj-sp-detail-panel-template-table oj-table {
+  width: 100%;
+}
+
+oj-sp-collection-detail-page oj-sp-detail-panel .oj-sp-detail-panel-search {
+  width: 90%;
+}
+
+oj-sp-collection-detail-page .oj-sp-detail-panel-item-image,
+oj-sp-detail-panel .oj-sp-detail-panel-item-image {
+  width: 100%;
+  height: auto;
+}
+
+oj-sp-collection-detail-page oj-list-view {
+  height: 100%;
+}
+
+oj-sp-collection-detail-page .multi-select oj-sp-detail-panel .oj-table {
+  background-color: white;
+}

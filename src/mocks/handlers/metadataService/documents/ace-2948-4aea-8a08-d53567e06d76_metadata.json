@@ -1,0 +1,101 @@
+{
+  "displayProperties": [
+    {
+      "default": {
+        "description": "Layout for Form",
+        "layout": {
+          "colspan": 3,
+          "direction": "row",
+          "displayProperties": ["RequisitioningBU", "PreparerId", "ExternallyManagedFlag", "Description", "ApprovedById", "RequisitioningBUId"]
+        }
+      }
+    }
+  ],
+  "metadata": {
+    "labelHint": "Personal Information",
+    "type": "object",
+    "properties": {
+      "RequisitioningBU": {
+        "type": "string",
+        "labelHint": "Requisitioning BU",
+        "validators": [
+          {
+            "options": {
+              "max": 240
+            }
+          }
+        ],
+        "nullable": true,
+        "extension": {
+          "controlType": "choice"
+        },
+        "x-hints": {
+          "controlType": "choice"
+        },
+        "readonly": false
+      },
+      "PreparerId": {
+        "type": "integer",
+        "format": "int64",
+        "nullable": false,
+        "extension": {
+          "precision": 18
+        },
+        "x-hints": {
+          "precision": 18
+        },
+        "labelHint": "PreparerId",
+        "readonly": false,
+        "required": true
+      },
+      "ExternallyManagedFlag": {
+        "type": "boolean",
+        "nullable": true,
+        "x-queryable": false,
+        "labelHint": "ExternallyManagedFlag",
+        "readonly": false
+      },
+      "ApprovedById": {
+        "type": "integer",
+        "format": "int64",
+        "nullable": true,
+        "extension": {
+          "precision": 18
+        },
+        "x-queryable": false,
+        "x-hints": {
+          "precision": 18
+        },
+        "labelHint": "ApprovedById",
+        "readonly": false
+      },
+      "Description": {
+        "type": "string",
+        "validators": [
+          {
+            "options": {
+              "max": 240
+            }
+          }
+        ],
+        "nullable": true,
+        "labelHint": "Description",
+        "readonly": false
+      },
+      "RequisitioningBUId": {
+        "type": "integer",
+        "format": "int64",
+        "nullable": false,
+        "extension": {
+          "precision": 18
+        },
+        "x-hints": {
+          "precision": 18
+        },
+        "labelHint": "RequisitioningBUId",
+        "readonly": false,
+        "required": true
+      }
+    }
+  }
+}

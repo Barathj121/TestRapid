@@ -1,0 +1,6 @@
+{
+  "@@locale": "es-mx",
+  "startDateErrorMessage": "La fecha de inicio no puede ser posterior a la fecha de finalización.",
+  "startTimeErrorMessage": "La hora de inicio no puede ser posterior a la fecha de finalización.",
+  "eventCreatedMessage": "Se ha creado un nuevo evento de calendario!!"
+}

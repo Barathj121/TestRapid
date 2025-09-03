@@ -1,0 +1,29 @@
+{
+  "sections": {
+    "WorkPreferencesSectionEdit": {
+      "travelDomestically": "Yes",
+      "travelInternationally": "Yes",
+      "willingToRelocate": "Yes",
+      "lengthOfRelocationValue": "1 Year",
+      "relocationReasonValue": "Temporary consultant project",
+      "workSchedulePreferencesValue": "Research tasks"
+    },
+    "RelationshipSectionEdit": {
+      "relationshipValue": "Spouse",
+      "countryValue": "United States",
+      "TINTypeValue": "SSN",
+      "genderValue": "Female",
+      "benefitsValue": "Yes",
+      "TINNumberValue": "123-45-6789"
+    },
+    "ModalDrawerSectionEdit": {
+      "messagesText": "Lorem ipsum",
+      "textAreaValue": "Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Cras et ipsum quis misemper accumsan. Integer pretium dui id massa. Suspendisse in nisl sit amet urnarutrum imperdiet. Nulla eu tellus. Donec ante nisi, ullamcorper quis, fringillanec, sagittis eleifend, pede. Nulla commodo interdum massa. Donec id metus. Fusceeu ipsum. Suspendisse auctor. Phasellus fermentum porttitor risus."
+    },
+    "EmptyStateSectionEdit": {
+      "emptyStatePrimaryText": "After details are added you can see them here",
+      "emptyStateSecondaryText": "Optional additional instruction or explanation text here if needed. Vestibulum tellus dui, elementum eget enim vel, tristique tincidunt dolor. Mauris metus dui, finibus eu aliquam vitae, pellentesque sed diam.",
+      "emptyStatePrimaryActionLabel": "Add Details"
+    }
+  }
+}

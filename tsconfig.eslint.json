@@ -1,0 +1,5 @@
+{
+  "compilerOptions": { "strict": true },
+  "include": ["./src/**/*.ts", "./src/**/*.tsx", "./src/**/*.d.ts", "./cypress/**/*.ts", "./cypress/**/*.tsx", "./types/**/*.ts", "*.ts"],
+  "exclude": ["./exchange_components/**/*", "**/*.js", "*.js"]
+}

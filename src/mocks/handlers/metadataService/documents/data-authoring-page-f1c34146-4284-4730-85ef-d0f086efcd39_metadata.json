@@ -1,0 +1,1042 @@
+{
+  "CONTEXT_ITEMS": [
+    {
+      "id": "northAmerica",
+      "label": "North America"
+    },
+    {
+      "id": "southAmerica",
+      "label": "South America"
+    },
+    {
+      "id": "europe",
+      "label": "Europe"
+    },
+    {
+      "id": "asia",
+      "label": "Asia"
+    },
+    {
+      "id": "australia",
+      "label": "Australia"
+    }
+  ],
+  "PAGE_GROUPS": [
+    {
+      "id": "pageGroup1",
+      "label": "Page Group 1",
+      "type": "pageGroup",
+      "pages": ["page1", "page2", "page3"]
+    },
+    {
+      "id": "pageGroup2",
+      "label": "Page Group 2",
+      "type": "pageGroup",
+      "pages": ["page4", "page5"]
+    },
+    {
+      "id": "pageGroup3",
+      "label": "Page group 3",
+      "type": "pageGroup",
+      "pages": ["page5", "page6", "page7"]
+    }
+  ],
+  "PAGES": [
+    {
+      "id": "page1",
+      "label": "Scenario Planning",
+      "type": "page",
+      "search": {
+        "askHint": "Search",
+        "context": {
+          "$search": {
+            "filters": {
+              "orderDate": {
+                "label": "Order Date"
+              }
+            }
+          }
+        },
+        "config": {
+          "description": "Search configuration",
+          "filters": {
+            "orderDate": {
+              "type": "dateRange",
+              "label": "Order Date",
+              "options": {
+                "field": "OrderDate"
+              },
+              "data": {
+                "start": "2024-01-12",
+                "end": "2024-12-12"
+              }
+            }
+          }
+        }
+      },
+      "gridOptions": {
+        "gridLayout": "above-fold"
+      },
+      "cards": [
+        {
+          "id": "kpi1",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "success",
+                  "text": "Good"
+                },
+                "title": "Demand Fulfillment",
+                "metric": "100%",
+                "meta": "Next 6 months",
+                "valueLoading": "pending",
+                "trendColor": "success",
+                "trendChart": {
+                  "type": "line",
+                  "data": [
+                    {
+                      "id": 0,
+                      "value": 2
+                    },
+                    {
+                      "id": 1,
+                      "value": 14
+                    },
+                    {
+                      "id": 2,
+                      "value": 25
+                    },
+                    {
+                      "id": 3,
+                      "value": 21
+                    },
+                    {
+                      "id": 4,
+                      "value": 43
+                    },
+                    {
+                      "id": 5,
+                      "value": 54
+                    },
+                    {
+                      "id": 6,
+                      "value": 47
+                    },
+                    {
+                      "id": 7,
+                      "value": 78
+                    },
+                    {
+                      "id": 8,
+                      "value": 88
+                    },
+                    {
+                      "id": 9,
+                      "value": 98
+                    }
+                  ],
+                  "valueField": "value"
+                },
+                "periodChangeIndicator": {
+                  "value": 10,
+                  "comparisonPeriod": "MoM"
+                }
+              },
+              "id": "kpi1"
+            },
+            "id": "kpi1",
+            "title": "Demand Fulfillment",
+            "viewType": ""
+          }
+        },
+        {
+          "id": "kpi2",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "success",
+                  "text": "Good"
+                },
+                "title": "Resource Utilization",
+                "metric": "85%",
+                "meta": "Within Range: 80%-100%",
+                "valueLoading": "pending",
+                "trendColor": "success",
+                "trendChart": {
+                  "type": "line",
+                  "data": [
+                    {
+                      "id": 0,
+                      "value": 2
+                    },
+                    {
+                      "id": 1,
+                      "value": 14
+                    },
+                    {
+                      "id": 2,
+                      "value": 25
+                    },
+                    {
+                      "id": 3,
+                      "value": 18
+                    },
+                    {
+                      "id": 4,
+                      "value": 12
+                    },
+                    {
+                      "id": 5,
+                      "value": 10
+                    },
+                    {
+                      "id": 6,
+                      "value": 9
+                    },
+                    {
+                      "id": 7,
+                      "value": 8
+                    },
+                    {
+                      "id": 8,
+                      "value": 3
+                    },
+                    {
+                      "id": 9,
+                      "value": 1
+                    }
+                  ],
+                  "valueField": "value"
+                },
+                "periodChangeIndicator": {
+                  "value": -5,
+                  "comparisonPeriod": "MoM"
+                }
+              },
+              "id": "kpi2"
+            },
+            "id": "kpi2",
+            "title": "Resource Utilization",
+            "viewType": ""
+          }
+        },
+        {
+          "id": "kpi3",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "warning",
+                  "text": "Good"
+                },
+                "title": "Empty Space",
+                "metric": "8.1",
+                "meta": "Current month",
+                "valueLoading": "pending",
+                "trendChartTitle": "Empty Space Trend Chart",
+                "trendColor": "success",
+                "trendChart": {
+                  "type": "line",
+                  "data": [
+                    {
+                      "id": 0,
+                      "value": 2
+                    },
+                    {
+                      "id": 1,
+                      "value": 14
+                    },
+                    {
+                      "id": 2,
+                      "value": 25
+                    },
+                    {
+                      "id": 3,
+                      "value": 9
+                    },
+                    {
+                      "id": 4,
+                      "value": 43
+                    },
+                    {
+                      "id": 5,
+                      "value": 54
+                    },
+                    {
+                      "id": 6,
+                      "value": 33
+                    },
+                    {
+                      "id": 7,
+                      "value": 78
+                    },
+                    {
+                      "id": 8,
+                      "value": 88
+                    },
+                    {
+                      "id": 9,
+                      "value": 98
+                    }
+                  ],
+                  "valueField": "value"
+                },
+                "periodChangeIndicator": {
+                  "value": 7,
+                  "comparisonPeriod": "MoM"
+                }
+              },
+              "id": "kpi3"
+            },
+            "id": "kpi3",
+            "title": "Empty Space",
+            "viewType": ""
+          }
+        },
+        {
+          "id": "kpi4",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "danger",
+                  "text": "Critical"
+                },
+                "title": "New Customers",
+                "metric": "150",
+                "meta": "Current month",
+                "valueLoading": "pending"
+              },
+              "id": "kpi4"
+            },
+            "id": "kpi4",
+            "title": "New Customers",
+            "viewType": ""
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": "ordersBarVertical",
+          "source": 0,
+          "content": {
+            "id": "ordersBarVertical",
+            "title": "Quantity vs Items in Stock by Products",
+            "viewType": "BarChart",
+            "data": {
+              "contentType": "chart",
+              "title": "Quantity vs Items in Stock by Products",
+              "chartType": "bar",
+              "orientation": "vertical",
+              "renderLegend": false,
+              "stacked": false,
+              "dataLabelPosition": "none",
+              "selectedValues": [
+                {
+                  "key": "revenue",
+                  "value": "sum"
+                },
+                {
+                  "key": "sales",
+                  "value": "sum"
+                }
+              ],
+              "selectedCategory": {
+                "key": "productCategory"
+              },
+              "data": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "page2",
+      "label": "Revenue Logs",
+      "type": "page",
+      "search": {
+        "askHint": "search"
+      },
+      "gridOptions": {
+        "gridLayout": "above-fold"
+      },
+      "cards": [
+        {
+          "id": "kpi1",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "success",
+                  "text": "Good"
+                },
+                "title": "Demand Fulfillment",
+                "metric": "100%",
+                "meta": "Next 6 months",
+                "valueLoading": "pending"
+              },
+              "id": "kpi1"
+            },
+            "id": "kpi1",
+            "title": "Demand Fulfillment",
+            "viewType": ""
+          }
+        },
+        {
+          "id": "kpi2",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "success",
+                  "text": "Good"
+                },
+                "title": "Resource Utilization",
+                "metric": "85%",
+                "meta": "Within Range: 80%-100%",
+                "valueLoading": "pending"
+              },
+              "id": "kpi2"
+            },
+            "id": "kpi2",
+            "title": "Resource Utilization",
+            "viewType": ""
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": "ordersBarVertical",
+          "source": 0,
+          "content": {
+            "id": "ordersBarVertical",
+            "title": "Quantity vs Items in Stock by Products",
+            "viewType": "BarChart",
+            "data": {
+              "contentType": "chart",
+              "title": "Quantity vs Items in Stock by Products",
+              "chartType": "bar",
+              "orientation": "vertical",
+              "renderLegend": false,
+              "data": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "page3",
+      "label": "Revenue",
+      "type": "page",
+      "cards": [],
+      "panels": []
+    },
+    {
+      "id": "page4",
+      "label": "Revenue Statetics",
+      "type": "page",
+      "cards": [
+        {
+          "id": "kpi1",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "success",
+                  "text": "Good"
+                },
+                "title": "Demand Fulfillment",
+                "metric": "100%",
+                "meta": "Next 6 months",
+                "valueLoading": "pending"
+              },
+              "id": "kpi1"
+            },
+            "id": "kpi1",
+            "title": "Demand Fulfillment",
+            "viewType": ""
+          }
+        },
+        {
+          "id": "kpi2",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "success",
+                  "text": "Good"
+                },
+                "title": "Resource Utilization",
+                "metric": "85%",
+                "meta": "Within Range: 80%-100%",
+                "valueLoading": "pending"
+              },
+              "id": "kpi2"
+            },
+            "id": "kpi2",
+            "title": "Resource Utilization",
+            "viewType": ""
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": "ordersBarVertical",
+          "source": 0,
+          "content": {
+            "id": "ordersBarVertical",
+            "title": "Quantity vs Items in Stock by Products",
+            "viewType": "BarChart",
+            "data": {
+              "contentType": "chart",
+              "title": "Quantity vs Items in Stock by Products",
+              "chartType": "bar",
+              "orientation": "vertical",
+              "renderLegend": false,
+              "data": []
+            }
+          }
+        },
+        {
+          "id": "ordersPie",
+          "source": 0,
+          "content": {
+            "id": "ordersPie",
+            "title": "Order Amount by Product",
+            "viewType": "PieChart",
+            "data": {
+              "contentType": "chart",
+              "title": "Order Amount by Product",
+              "chartType": "pie",
+              "orientation": null,
+              "renderLegend": true,
+              "data": []
+            }
+          }
+        },
+        {
+          "id": "ordersLine",
+          "source": 0,
+          "content": {
+            "id": "ordersLine",
+            "title": "Inventory Levels by Category Trend",
+            "viewType": "LineChart",
+            "data": {
+              "contentType": "chart",
+              "title": "Inventory Levels by Category Trend",
+              "chartType": "line",
+              "orientation": null,
+              "renderLegend": false,
+              "data": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "page5",
+      "label": "Revenue View",
+      "type": "page",
+      "cards": [
+        {
+          "id": "kpi2",
+          "source": 0,
+          "content": {
+            "data": {
+              "data": {
+                "badge": {
+                  "status": "success",
+                  "text": "Good"
+                },
+                "title": "Resource Utilization",
+                "metric": "85%",
+                "meta": "Within Range: 80%-100%",
+                "valueLoading": "pending"
+              },
+              "id": "kpi2"
+            },
+            "id": "kpi2",
+            "title": "Resource Utilization",
+            "viewType": ""
+          }
+        }
+      ],
+      "panels": [
+        {
+          "id": "ordersLine",
+          "source": 0,
+          "content": {
+            "id": "ordersLine",
+            "title": "Inventory Levels by Category Trend",
+            "viewType": "LineChart",
+            "data": {
+              "contentType": "chart",
+              "title": "Inventory Levels by Category Trend",
+              "chartType": "line",
+              "orientation": null,
+              "renderLegend": false,
+              "data": []
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "page6",
+      "label": "Demand Fulfillment",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page7",
+      "label": "Yearly Forecast",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page8",
+      "label": "Demand and Supply",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page9",
+      "label": "Page 9",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page10",
+      "label": "Page 10",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page11",
+      "label": "Page 11",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page12",
+      "label": "Page 12",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page13",
+      "label": "Page 13",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page14",
+      "label": "Page 14",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page15",
+      "label": "Page 15",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page16",
+      "label": "Page 16",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page17",
+      "label": "Page 17",
+      "type": "page",
+      "search": null,
+      "panels": []
+    },
+    {
+      "id": "page18",
+      "label": "Page 18",
+      "type": "page",
+      "search": null,
+      "panels": []
+    }
+  ],
+  "LIBRARY_CONTENT_INFO": [
+    {
+      "id": "kpi1",
+      "title": "Demand fulfillment",
+      "type": "kpi",
+      "viewType": "",
+      "icon": "oj-ux-ico-object-card",
+      "description": "New card 1 description",
+      "data": {
+        "id": "kpi1",
+        "data": {
+          "badge": {
+            "status": "success",
+            "text": "Good"
+          },
+          "title": "Demand fulfillment",
+          "metric": "100%",
+          "meta": "Next 6 months"
+        }
+      }
+    },
+    {
+      "id": "kpi2",
+      "title": "Resource utilization",
+      "type": "kpi",
+      "viewType": "",
+      "icon": "oj-ux-ico-object-card",
+      "description": "New card 2 description",
+      "data": {
+        "id": "kpi2",
+        "data": {
+          "badge": {
+            "status": "success",
+            "text": "Good"
+          },
+          "title": "Resource utilization",
+          "metric": "85%",
+          "meta": "Within range: 80%-100%"
+        }
+      }
+    },
+    {
+      "id": "kpi3",
+      "title": "Revenue",
+      "type": "kpi",
+      "viewType": "",
+      "icon": "oj-ux-ico-object-card",
+      "description": "New card 3 description",
+      "data": {
+        "id": "kpi3",
+        "data": {
+          "badge": {
+            "status": "warning",
+            "text": "Attention"
+          },
+          "title": "Revenue",
+          "metric": "18.4M",
+          "meta": "Current month"
+        }
+      }
+    },
+    {
+      "id": "kpi4",
+      "title": "Demand at risk",
+      "type": "kpi",
+      "viewType": "",
+      "icon": "oj-ux-ico-object-card",
+      "description": "New card 4 description",
+      "data": {
+        "id": "kpi4",
+        "data": {
+          "badge": {
+            "status": "success",
+            "text": "Good"
+          },
+          "title": "Demand at risk",
+          "metric": "14K",
+          "meta": "Goal: <30K"
+        }
+      }
+    },
+    {
+      "id": "kpi5",
+      "title": "Inventory turns",
+      "type": "kpi",
+      "viewType": "",
+      "icon": "oj-ux-ico-object-card",
+      "description": "New card 5 description",
+      "data": {
+        "id": "kpi5",
+        "data": {
+          "badge": {
+            "status": "warning",
+            "text": "Attention"
+          },
+          "title": "Inventory turns",
+          "metric": "5.2",
+          "meta": "Low: <10"
+        }
+      }
+    },
+    {
+      "id": "kpi6",
+      "title": "Forecast comparison",
+      "type": "kpi",
+      "viewType": "",
+      "icon": "oj-ux-ico-object-card",
+      "description": "New card 6 description",
+      "data": {
+        "id": "kpi6",
+        "data": {
+          "badge": {
+            "status": "danger",
+            "text": "Critical"
+          },
+          "title": "Forecast comparison",
+          "metric": "-62K",
+          "meta": "Low: -62K"
+        }
+      }
+    },
+    {
+      "id": "ordersBarHorizontal",
+      "type": "vis",
+      "title": "Inventory levels by quarter",
+      "viewType": "BarChart",
+      "icon": "oj-ux-ico-chart-bar-h",
+      "description": "Items in stock by category name for the last month",
+      "data": {
+        "title": "Inventory levels by date",
+        "chartType": "bar",
+        "orientation": "vertical",
+        "renderLegend": true,
+        "selectedValues": [
+          {
+            "key": "revenue",
+            "value": "sum"
+          },
+          {
+            "key": "sales",
+            "value": "sum"
+          }
+        ],
+        "selectedCategory": {
+          "key": "productCategory"
+        }
+      }
+    },
+    {
+      "id": "ordersBarVertical",
+      "viewType": "BarChart",
+      "type": "vis",
+      "title": "Items in stock by product",
+      "icon": "oj-ux-ico-chart-bar-v",
+      "description": "Items in stock for top 30 products based on quantity",
+      "data": {
+        "title": "Items in stock by product",
+        "chartType": "bar",
+        "orientation": "vertical",
+        "renderLegend": false,
+        "stacked": false,
+        "selectedValues": [
+          {
+            "key": "revenue",
+            "value": "sum"
+          },
+          {
+            "key": "sales",
+            "value": "sum"
+          }
+        ],
+        "selectedCategory": {
+          "key": "productCategory"
+        }
+      }
+    },
+    {
+      "id": "object3",
+      "type": "vis",
+      "title": "Order amount by product ",
+      "viewType": "PieChart",
+      "icon": "oj-ux-ico-chart-pie",
+      "description": "Order amount by product category for the last quarter",
+      "data": {
+        "title": "Order amount by product ",
+        "chartType": "pie",
+        "orientation": "vertical",
+        "renderLegend": true,
+        "selectedValues": [
+          {
+            "key": "revenue",
+            "value": "sum"
+          },
+          {
+            "key": "sales",
+            "value": "sum"
+          }
+        ],
+        "selectedCategory": {
+          "key": "productCategory"
+        }
+      }
+    },
+    {
+      "id": "object4",
+      "type": "vis",
+      "title": "Inventory levels by category trend",
+      "icon": "oj-ux-ico-chart-line",
+      "description": "Items in stock by product category with forecast",
+      "viewType": "LineChart",
+      "data": {
+        "title": "Inventory levels by category trend",
+        "chartType": "line",
+        "orientation": "vertical",
+        "renderLegend": false,
+        "selectedValues": [
+          {
+            "key": "revenue",
+            "value": "sum"
+          },
+          {
+            "key": "sales",
+            "value": "sum"
+          }
+        ],
+        "selectedCategory": {
+          "key": "productCategory"
+        }
+      }
+    },
+    {
+      "id": "object5",
+      "type": "vis",
+      "title": "Quantity by product category and date",
+      "icon": "oj-ux-ico-chart-line-area",
+      "description": "Quantity by product category over last 2 months",
+      "viewType": "AreaChart",
+      "data": {
+        "title": "Quantity by product category and date",
+        "chartType": "area",
+        "orientation": "vertical",
+        "renderLegend": false,
+        "selectedValues": [
+          {
+            "key": "revenue",
+            "value": "sum"
+          },
+          {
+            "key": "sales",
+            "value": "sum"
+          }
+        ],
+        "selectedCategory": {
+          "key": "productCategory"
+        }
+      }
+    },
+    {
+      "id": "object6",
+      "type": "vis",
+      "title": "Supply plan: Top utilized resources",
+      "icon": "oj-ux-ico-chart-combo",
+      "description": "Items in stock by product category and month",
+      "viewType": "ComboChart",
+      "data": {
+        "title": "Supply plan: Top utilized resources",
+        "chartType": "combo",
+        "orientation": "vertical",
+        "renderLegend": false,
+        "selectedValues": [
+          {
+            "key": "revenue",
+            "value": "sum"
+          },
+          {
+            "key": "sales",
+            "value": "sum"
+          }
+        ],
+        "selectedCategory": {
+          "key": "productCategory"
+        }
+      }
+    },
+    {
+      "id": "object7",
+      "type": "collection",
+      "title": "Collection",
+      "icon": "oj-ux-ico-tables-basic",
+      "description": "Collection content",
+      "viewType": "Table",
+      "data": {
+        "title": "Collection",
+        "isCollection": true,
+        "collectionType": "Table",
+        "data": [
+          {
+            "id": 1,
+            "name": "Chris Black",
+            "title": "Oracle Cloud Infrastructure GTM Channel Director EMEA",
+            "initials": "CR"
+          },
+          {
+            "id": 2,
+            "name": "Christine Cooper",
+            "title": "Senior Principal Escalation Manager",
+            "initials": "CC"
+          },
+          {
+            "id": 3,
+            "name": "Chris Benalamore",
+            "title": "Area Business Operations Director EMEA & JAPAC",
+            "initials": "CB"
+          },
+          {
+            "id": 4,
+            "name": "Christopher Johnson",
+            "title": "Vice-President HCM Application Development",
+            "initials": "CJ"
+          },
+          {
+            "id": 5,
+            "name": "Samire Christian",
+            "title": "Consulting Project Technical Manager",
+            "initials": "SC"
+          },
+          {
+            "id": 6,
+            "name": "Kurt Marchris",
+            "title": "Customer Service Analyst",
+            "initials": "KM"
+          },
+          {
+            "id": 7,
+            "name": "Zelda Christian Cooperman",
+            "title": "Senior Principal Escalation Manager",
+            "initials": "ZC"
+          }
+        ]
+      }
+    },
+    {
+      "id": "object9",
+      "type": "collection",
+      "title": "Consensus forecast",
+      "icon": "oj-ux-ico-data-grid-page-template",
+      "description": "Collection content",
+      "viewType": "DataGrid",
+      "data": {
+        "title": "Consensus forecast",
+        "isCollection": true,
+        "collectionType": "DataGrid",
+        "hiddenColumns": []
+      }
+    }
+  ]
+}

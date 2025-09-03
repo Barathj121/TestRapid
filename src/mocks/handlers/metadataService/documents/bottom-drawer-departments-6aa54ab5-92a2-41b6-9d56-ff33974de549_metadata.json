@@ -1,0 +1,547 @@
+{
+  "title": "",
+  "description": "",
+  "variables": {
+    "mode": {
+      "type": "string",
+      "required": false,
+      "input": "fromUrl",
+      "defaultValue": "demo"
+    },
+    "linkDisplayDP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $page.constants.linkDisplayOptions }}",
+        "itemType": "valueLabelPairDataType",
+        "keyAttributes": "value"
+      }
+    },
+    "profilesDP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": "{{ $page.constants.profilesArray }}",
+        "itemType": "profileDataType",
+        "keyAttributes": "value"
+      }
+    },
+    "selectedProfile": {
+      "type": "object",
+      "defaultValue": {
+        "key": "{{ $page.constants.profilesArray[0].value }}",
+        "data": "{{ $page.constants.profilesArray[0] }}"
+      },
+      "onValueChanged": {
+        "chains": [
+          {
+            "chainId": "loadData",
+            "parameters": {
+              "id": "[[ $page.variables.selectedProfile.key ]]"
+            }
+          }
+        ]
+      }
+    },
+    "eventNotificationMessage": {
+      "type": "object[]"
+    },
+    "linkDisplay": {
+      "type": "string",
+      "defaultValue": "on"
+    },
+    "selectedObjectTitle": {
+      "type": "string",
+      "defaultValue": "Rory Johnson"
+    },
+    "nboxRows": {
+      "type": "object[]",
+      "defaultValue": [{ "id": "0" }, { "id": "1" }]
+    },
+    "nboxColumns": {
+      "type": "object[]",
+      "defaultValue": [{ "id": "0" }, { "id": "1" }, { "id": "2" }]
+    },
+    "nboxCells": {
+      "type": "object[]",
+      "defaultValue": [
+        { "row": "0", "column": "0", "label": "Misaligned Talent", "shortDesc": "Misaligned Talent", "showCount": "on" },
+        { "row": "0", "column": "1", "label": "Solid Talent", "shortDesc": "Solid Talent", "showCount": "on" },
+        { "row": "0", "column": "2", "label": "Expert Talent", "shortDesc": "Expert Talent", "showCount": "on" },
+        { "row": "1", "column": "0", "label": "Unproven Talent", "shortDesc": "Unproven Talent", "showCount": "on" },
+        { "row": "1", "column": "1", "label": "Core Talent", "shortDesc": "Core Talent", "showCount": "on" },
+        { "row": "1", "column": "2", "label": "Flexible Talent", "shortDesc": "Flexible Talent", "showCount": "on" }
+      ]
+    },
+    "nboxStyleDefaults": {
+      "type": "object",
+      "defaultValue": {
+        "cellDefaults": { "labelHalign": "start", "svgStyle": { "fill": "rgb(196,212,189)" } }
+      }
+    },
+    "nboxDP": {
+      "type": "vb/ArrayDataProvider2",
+      "defaultValue": {
+        "data": [
+          {
+            "name": "Nina Evans 1",
+            "position": "Product Management Director",
+            "department": "Product Management",
+            "role": "Manager",
+            "experience": "3-5 years",
+            "performance": "0",
+            "potential": "0",
+            "initials": "NE"
+          },
+          {
+            "name": "Jon Wu 3",
+            "position": "Vice President",
+            "department": "Development",
+            "role": "Manager",
+            "experience": "3-5 years",
+            "performance": "0",
+            "potential": "0",
+            "initials": "JW"
+          },
+          {
+            "name": "Dan Raphaely 3",
+            "position": "Software Development Senior Director",
+            "department": "Development",
+            "role": "Manager",
+            "experience": "6+ years",
+            "performance": "0",
+            "potential": "0",
+            "initials": "DR"
+          },
+          {
+            "name": "Susan Higgins 1",
+            "position": "Principal Technical Writer",
+            "department": "Documentation",
+            "role": "Individual Contributor",
+            "experience": "6+ years",
+            "performance": "0",
+            "potential": "1",
+            "initials": "SH"
+          },
+          {
+            "name": "Kelly Sullivan 1",
+            "position": "Marketing Director",
+            "department": "Marketing",
+            "role": "Manager",
+            "experience": "6+ years",
+            "performance": "0",
+            "potential": "1",
+            "initials": "KS"
+          },
+          {
+            "name": "Steven King 1",
+            "position": "Software Development Senior Director",
+            "department": "Development",
+            "role": "Manager",
+            "experience": "6+ years",
+            "performance": "0",
+            "potential": "2",
+            "initials": "SK"
+          },
+          {
+            "name": "Alex Hunold 1",
+            "position": "Architect",
+            "department": "Development",
+            "role": "Individual Contributor",
+            "experience": "0-2 years",
+            "performance": "0",
+            "potential": "2",
+            "initials": "AH"
+          },
+          {
+            "name": "Curtis Davies 1",
+            "position": "Principal Software Engineer",
+            "department": "Development",
+            "role": "Individual Contributor",
+            "experience": "0-2 years",
+            "performance": "1",
+            "potential": "0",
+            "initials": "CD"
+          },
+          {
+            "name": "James Marlow 1",
+            "position": "Senior Software Engineer",
+            "department": "Development",
+            "role": "Individual Contributor",
+            "experience": "3-5 years",
+            "performance": "1",
+            "potential": "0",
+            "initials": "JM"
+          },
+          {
+            "name": "David Yong 1",
+            "position": "Senior Documentation Manager",
+            "department": "Documentation",
+            "role": "Manager",
+            "experience": "3-5 years",
+            "performance": "1",
+            "potential": "1",
+            "initials": "DY"
+          },
+          {
+            "name": "Nina Evans 2",
+            "position": "Principal Technical Writer",
+            "department": "Documentation",
+            "role": "Individual Contributor",
+            "experience": "6+ years",
+            "performance": "1",
+            "potential": "1",
+            "initials": "NE"
+          },
+          {
+            "name": "Simon Austin 2",
+            "position": "Principal Marketing Manager",
+            "department": "Marketing",
+            "role": "Individual Contributor",
+            "experience": "0-2 years",
+            "performance": "1",
+            "potential": "2",
+            "initials": "SA",
+            "background": "purple"
+          },
+          {
+            "name": "David Yong 2",
+            "position": "Senior Marketing Manager",
+            "department": "Marketing",
+            "role": "Individual Contributor",
+            "experience": "3-5 years",
+            "performance": "1",
+            "potential": "2",
+            "initials": "DY",
+            "background": "purple"
+          },
+          {
+            "name": "Susan Higgins 3",
+            "position": "Senior Software Engineer",
+            "department": "Development",
+            "role": "Individual Contributor",
+            "experience": "3-5 years",
+            "performance": "2",
+            "potential": "0",
+            "initials": "SH"
+          },
+          {
+            "name": "Kelly Sullivan 3",
+            "position": "Product Management Director",
+            "department": "Product Management",
+            "role": "Manager",
+            "experience": "3-5 years",
+            "performance": "2",
+            "potential": "0",
+            "initials": "KS"
+          },
+          {
+            "name": "James Marlow 3",
+            "position": "Senior Marketing Manager",
+            "department": "Marketing",
+            "role": "Individual Contributor",
+            "experience": "3-5 years",
+            "performance": "2",
+            "potential": "2",
+            "initials": "JM"
+          }
+        ],
+        "keyAttributes": "name"
+      }
+    },
+    "publicWorkers": {
+      "type": "page:getPublicWorkersResponse"
+    },
+    "publicWorkersDetailFormLoadingStatus": {
+      "type": "string",
+      "defaultValue": "pending"
+    },
+    "publicWorkersDetailFormRenderedFields": {
+      "type": "any[]",
+      "onValueChanged": {
+        "chains": [
+          {
+            "chainId": "loadData",
+            "parameters": {
+              "id": "[[ $page.variables.selectedProfile.key ]]"
+            }
+          }
+        ]
+      }
+    }
+  },
+  "types": {
+    "valueLabelPairDataType": {
+      "value": "string",
+      "label": "string"
+    },
+    "profileDataType": {
+      "value": "string",
+      "label": "string"
+    },
+    "getPublicWorkersResponse": "object",
+    "@decorators.getPublicWorkersResponse": {
+      "endpoint": "get_publicWorkers",
+      "service": "publicWorkers",
+      "path": "response"
+    }
+  },
+  "chains": {
+    "loadPublicWorkersChain": {
+      "root": "setPendingFormStatus",
+      "description": "Loads publicWorkers record data",
+      "variables": {
+        "fetchedFields": {
+          "type": "any[]",
+          "input": "fromCaller"
+        },
+        "publicWorkersId": {
+          "type": "string",
+          "input": "fromCaller",
+          "defaultValue": "5"
+        }
+      },
+      "actions": {
+        "setPendingFormStatus": {
+          "module": "vb/action/builtin/assignVariablesAction",
+          "parameters": {
+            "$page.variables.publicWorkersDetailFormLoadingStatus": {
+              "source": "pending"
+            }
+          },
+          "outcomes": {
+            "success": "resetPublicWorkersData"
+          },
+          "description": "Updates status of the form to Pending.",
+          "label": "Set Form status to Pending"
+        },
+        "resetPublicWorkersData": {
+          "module": "vb/action/builtin/resetVariablesAction",
+          "parameters": {
+            "variables": ["$page.variables.publicWorkers"]
+          },
+          "outcomes": {
+            "success": "testValidInput"
+          },
+          "description": "Clears publicWorkers data the variable holds",
+          "label": "Reset publicWorkers variable"
+        },
+        "testValidInput": {
+          "module": "vb/action/builtin/ifAction",
+          "parameters": {
+            "condition": "[[ $chain.variables.fetchedFields && $chain.variables.fetchedFields.length && $chain.variables.publicWorkersId !== undefined ]]"
+          },
+          "outcomes": {
+            "true": "assignFetchedFields"
+          },
+          "description": "Tests the REST call can be initiated",
+          "label": "Test valid input"
+        },
+        "assignFetchedFields": {
+          "module": "vb/action/builtin/assignVariablesAction",
+          "parameters": {
+            "$chain.variables.fetchedFields": {
+              "source": "{{ $chain.variables.fetchedFields.concat(['DisplayName', 'Title']) }}"
+            }
+          },
+          "outcomes": {
+            "success": "loadPublicWorkers"
+          },
+          "description": "Include more fields in the fetch other than the ones already in the form",
+          "label": "Assign fetched fields"
+        },
+        "loadPublicWorkers": {
+          "module": "vb/action/builtin/restAction",
+          "parameters": {
+            "endpoint": "publicWorkers/get_publicWorkers",
+            "uriParams": {
+              "publicWorkers_Id": "[[ $chain.variables.publicWorkersId ]]",
+              "expand": "assignments,phones"
+            },
+            "responseTransformFunctions": {
+              "body": "[[ $flow.functions.flattenPerson ]]"
+            }
+          },
+          "outcomes": {
+            "success": "assignPublicWorkersData",
+            "failure": "fireErrorNotification"
+          },
+          "description": "Initiates REST call loading publicWorkers data",
+          "label": "Load publicWorkers record"
+        },
+        "assignPublicWorkersData": {
+          "module": "vb/action/builtin/assignVariablesAction",
+          "parameters": {
+            "$page.variables.publicWorkers": {
+              "source": "{{ $chain.results.loadPublicWorkers.body }}",
+              "auto": "always"
+            },
+            "$page.variables.selectedObjectTitle": {
+              "source": "[[ $chain.results.loadPublicWorkers.body.DisplayName ]]"
+            }
+          },
+          "outcomes": {
+            "success": "setReadyFormStatus"
+          },
+          "description": "Assigns data loaded by the REST call to the publicWorkers variable",
+          "label": "Assign publicWorkers data"
+        },
+        "setReadyFormStatus": {
+          "module": "vb/action/builtin/assignVariablesAction",
+          "parameters": {
+            "$page.variables.publicWorkersDetailFormLoadingStatus": {
+              "source": "ready"
+            }
+          }
+        },
+        "fireErrorNotification": {
+          "module": "vb/action/builtin/fireNotificationEventAction",
+          "parameters": {
+            "summary": "Could not load data",
+            "message": "[[ 'Could not load data: status ' + $chain.results.loadPublicWorkers.payload.status ]]",
+            "type": "error",
+            "displayMode": "persist"
+          },
+          "outcomes": {},
+          "description": "Shows an error message informing about data load failure",
+          "label": "Show error message"
+        }
+      }
+    },
+    "loadData": {
+      "root": "ifFetchData",
+      "description": "Loads publicWorkers",
+      "variables": {
+        "id": {
+          "type": "string",
+          "input": "fromCaller",
+          "defaultValue": "5"
+        }
+      },
+      "actions": {
+        "ifFetchData": {
+          "module": "vb/action/builtin/ifAction",
+          "parameters": {
+            "condition": "[[ $chain.variables.id !== '1' ]]"
+          },
+          "outcomes": {
+            "true": "loadPublicWorkers",
+            "false": "resetConfigurableFormData"
+          },
+          "description": "Tests the form data is from REST or from sandbox",
+          "label": "Test form data source"
+        },
+        "loadPublicWorkers": {
+          "module": "vb/action/builtin/callChainAction",
+          "parameters": {
+            "id": "loadPublicWorkersChain",
+            "params": {
+              "fetchedFields": "[[ $page.variables.publicWorkersDetailFormRenderedFields ]]",
+              "publicWorkersId": "[[ $chain.variables.id ]]"
+            }
+          }
+        },
+        "resetConfigurableFormData": {
+          "module": "vb/action/builtin/resetVariablesAction",
+          "parameters": {
+            "variables": ["$page.variables.selectedObjectTitle", "$page.variables.selectedProfile"]
+          },
+          "description": "reset form data that will pass to ELI",
+          "label": "Reset form data"
+        }
+      }
+    },
+    "genericActionChain": {
+      "root": "showActionMessage",
+      "description": "Notifiy action is triggered",
+      "variables": {
+        "actionId": {
+          "type": "string",
+          "description": "Action id",
+          "input": "fromCaller",
+          "required": true
+        }
+      },
+      "actions": {
+        "showActionMessage": {
+          "module": "vb/action/builtin/assignVariablesAction",
+          "parameters": {
+            "$page.variables.eventNotificationMessage": {
+              "source": "[[ { summary: 'Action', detail: $chain.variables.actionId + ' is triggered.', severity: 'confirmation' } ]]",
+              "auto": "always"
+            }
+          }
+        }
+      }
+    }
+  },
+  "eventListeners": {
+    "onNavigationAction": {
+      "chains": [
+        {
+          "chainId": "genericActionChain",
+          "parameters": {
+            "actionId": "{{ 'Navigation' }}"
+          }
+        }
+      ]
+    }
+  },
+  "constants": {
+    "linkDisplayOptions": {
+      "type": "valueLabelPairDataType[]",
+      "defaultValue": [
+        { "value": "on", "label": "On" },
+        { "value": "off", "label": "Off" }
+      ]
+    },
+    "profilesArray": {
+      "type": "profileDataType[]",
+      "defaultValue": [
+        {
+          "value": "14",
+          "label": "Pamela Hamilton"
+        },
+        {
+          "value": "15",
+          "label": "Tracy Peters"
+        },
+        {
+          "value": "16",
+          "label": "Paul Carlen"
+        }
+      ]
+    }
+  },
+  "imports": {
+    "components": {
+      "oj-sp-smart-filter-search": {
+        "path": "oj-sp/smart-filter-search/loader"
+      },
+      "oj-select-single": {
+        "path": "ojs/ojselectsingle"
+      },
+      "oj-messages": {
+        "path": "ojs/ojmessages"
+      },
+      "oj-dynamic-form": {
+        "path": "oj-dynamic/form/loader"
+      },
+      "oj-input-text": {
+        "path": "ojs/ojinputtext"
+      },
+      "oj-collapsible": {
+        "path": "ojs/ojcollapsible"
+      },
+      "oj-n-box": {
+        "path": "ojs/ojnbox"
+      }
+    }
+  },
+  "metadata": {
+    "publicWorkersGetPublicWorkersMetadata": {
+      "type": "vb/DynamicLayoutMetadataProviderDescriptor",
+      "defaultValue": {
+        "endpoint": "publicWorkers/get_publicWorkers"
+      }
+    }
+  }
+}

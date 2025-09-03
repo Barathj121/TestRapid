@@ -1,0 +1,29 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "sourceMap": false,
+    "jsx": "react-jsx",
+    "paths": {
+      "react": ["../node_modules/preact/compat/"],
+      "react-dom": ["../node_modules/preact/compat/"],
+      "ojs/*": ["../node_modules/@oracle/oraclejet/dist/types/*"],
+      "oj-c/*": ["../node_modules/@oracle/oraclejet-core-pack/oj-c/types/*"],
+      "@gbu/rapid-components": ["../node_modules/@gbu/rapid-components/src/index.ts"],
+      "@gbu/rapid-pages": ["../node_modules/@gbu/rapid-pages/src/index.ts"],
+      "@gbu/rapid-providers": ["../node_modules/@gbu/rapid-providers/src/index.ts"],
+      "@gbu/rapid-models": ["../node_modules/@gbu/rapid-models/src/index.ts"],
+      "oj-gbu-comp/*": ["../node_modules/@gbu/rapid-jet/exchange_components/oj-gbu-comp/types/*"],
+      "oj-dynamic/*": ["../node_modules/@gbu/rapid-jet/exchange_components/oj-dynamic/types/*"],
+      "oj-sp/*": ["../node_modules/@gbu/rapid-jet/exchange_components/oj-sp/types/*"]
+    },
+    "types": [
+      "../node_modules/cypress",
+      "../node_modules/@types/node",
+      "../node_modules/@testing-library/cypress",
+      "../node_modules/@4tw/cypress-drag-drop"
+    ]
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/dist/**", "**/node_modules/**", "**/files/**"]
+}

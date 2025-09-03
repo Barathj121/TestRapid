@@ -1,0 +1,36 @@
+{
+  "data": {
+    "add-tile-00": [
+      {
+        "id": 0,
+        "series": "Series 1",
+        "group": "Group A",
+        "value": 6234
+      },
+      {
+        "id": 1,
+        "series": "Series 2",
+        "group": "Group A",
+        "value": 8345
+      },
+      {
+        "id": 2,
+        "series": "Series 3",
+        "group": "Group A",
+        "value": 2346
+      },
+      {
+        "id": 3,
+        "series": "Series 4",
+        "group": "Group A",
+        "value": 3526
+      },
+      {
+        "id": 4,
+        "series": "Series 5",
+        "group": "Group A",
+        "value": 8463
+      }
+    ]
+  }
+}

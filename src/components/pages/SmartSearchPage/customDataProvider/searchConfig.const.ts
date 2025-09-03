@@ -1,0 +1,194 @@
+import type { SearchConfig } from '@gbu/rapid-providers';
+import ArrayDataProvider from 'ojs/ojarraydataprovider';
+
+export const exampleSearchConfig: SearchConfig = {
+  description: 'Example configuration',
+  filters: {
+    salaryBigNum: {
+      type: 'bigNumeric',
+      label: 'Salary (Big Numeric)',
+      backendFieldName: 'salaryBigNum',
+      fieldLocation: 'salary',
+      optionsConfig: {
+        range: {
+          start: '000000000000000000000000000000000001',
+          end: '100000000000000000000000000000000000',
+        },
+      },
+    },
+    toggle: {
+      type: 'toggle',
+      label: 'Vice President',
+      backendFieldName: 'designationLOV',
+      fieldLocation: 'designation',
+      optionsConfig: {
+        criteria: {
+          op: '$eq',
+          value: {
+            designationLOV: 'Vice President',
+          },
+        },
+      },
+    },
+    status: {
+      type: 'single',
+      label: 'Status',
+      backendFieldName: 'statusLOV',
+      fieldLocation: 'status',
+      optionsConfig: {
+        data: new ArrayDataProvider(
+          [
+            {
+              value: 'active',
+              label: 'Active',
+            },
+            {
+              value: 'terminated',
+              label: 'Terminated',
+            },
+            {
+              value: 'on-leave',
+              label: 'On Leave',
+            },
+          ],
+          { keyAttributes: 'value' }
+        ),
+        keys: {
+          value: 'value',
+          label: 'label',
+        },
+        defaultValue: {
+          value: 'active',
+          item: {
+            key: 'value',
+            data: {
+              value: 'active',
+              label: 'Active',
+            },
+          },
+        },
+      },
+    },
+    age: {
+      type: 'bigNumeric',
+      label: 'Age',
+      backendFieldName: 'ageLOV',
+      fieldLocation: 'age',
+      optionsConfig: {
+        range: {
+          start: '20',
+          end: '50',
+        },
+      },
+    },
+    designation: {
+      type: 'single',
+      label: 'Designation',
+      backendFieldName: 'designationLOV',
+      fieldLocation: 'occupation.designation',
+      optionsConfig: {
+        data: new ArrayDataProvider(
+          [
+            {
+              label: 'CEO',
+              value: 'CEO',
+            },
+            {
+              label: 'President',
+              value: 'President',
+            },
+            {
+              label: 'Vice President',
+              value: 'Vice President',
+            },
+          ],
+          { keyAttributes: 'value' }
+        ),
+        defaultValue: {
+          value: 'President',
+          item: {
+            key: 'President',
+            data: {
+              value: 'President',
+              label: 'President',
+            },
+          },
+        },
+        keys: {
+          value: 'value',
+          label: 'label',
+        },
+      },
+    },
+    salary: {
+      type: 'numericRange',
+      label: 'Salaries',
+      backendFieldName: 'salary',
+      fieldLocation: 'salary',
+      optionsConfig: {
+        range: {
+          start: 10000,
+          end: 100000,
+        },
+      },
+    },
+    dateOfJoining: {
+      type: 'dateRange',
+      label: 'Join Date',
+      backendFieldName: 'dateOfJoining',
+      fieldLocation: 'dateOfJoining',
+      optionsConfig: {
+        range: {
+          start: '2020-01-01',
+          end: '2023-02-01',
+        },
+      },
+    },
+    keyword: {
+      type: 'keyword',
+      label: 'Keyword - er',
+      backendFieldName: 'keyword',
+      fieldLocation: 'keyword',
+      optionsConfig: {
+        text: 'er',
+      },
+    },
+    gender: {
+      type: 'multiple',
+      label: 'Gender',
+      backendFieldName: 'gender',
+      fieldLocation: 'gender',
+      optionsConfig: {
+        data: new ArrayDataProvider(
+          [
+            {
+              label: 'Male',
+              value: 'Male',
+            },
+            {
+              label: 'Female',
+              value: 'Female',
+            },
+          ],
+          { keyAttributes: 'value' }
+        ),
+        defaultValue: {
+          values: ['Male'],
+          items: [
+            {
+              key: 'Male',
+              data: {
+                value: 'Male',
+                label: 'Male',
+              },
+            },
+          ],
+        },
+        keys: {
+          value: 'value',
+          label: 'label',
+        },
+      },
+    },
+  },
+};

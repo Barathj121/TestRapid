@@ -1,0 +1,20 @@
+{
+  "@@locale": "en-US",
+  "noTiles": "No cards to display",
+  "tilesListViewLabel": "Available tiles",
+  "countTranslations_result": "{n} result",
+  "countTranslations_results": "{n} results",
+  "countTranslations_selection": "{n} Card Selected",
+  "countTranslations_selections": "{n} Cards Selected",
+  "tileTranslations_tileSizes": "Tile Size",
+  "tileTranslations_select": "Select",
+  "tileTranslations_selected": "Selected",
+  "tileTranslations_favorite": "Favorite",
+  "tileTranslations_preview": "Preview",
+  "tileTranslations_flippable": "Flippable",
+  "tileTranslations_defaultSize": "Default size: ",
+  "tileTranslations_availableSizes": "Available sizes: ",
+  "tileTranslations_tilePreviewImgAlt": "Tile preview image",
+  "tileTranslations_more": "More",
+  "previewDrawerTranslations_sizeLabel": "Size"
+}

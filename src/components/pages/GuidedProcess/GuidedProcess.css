@@ -1,0 +1,15 @@
+.oj-gbu-search-table {
+  min-height: calc(2 * var(--oj-collection-grid-row-height));
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.blocktext {
+  margin-left: auto;
+  margin-right: auto;
+  margin-top: 10%;
+  width: 30em;
+}
+.goBack {
+  margin-top: 20px;
+}

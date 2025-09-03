@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "enterpriseId": 5,
+      "id": 263,
+      "parentId": 262,
+      "order": 0,
+      "obsId": null,
+      "name": "Process Area",
+      "description": null,
+      "code": "2301",
+      "lastUpdated": "2021-08-13T02:47:46.673761-05:00",
+      "_type": "wbs"
+    },
+    {
+      "enterpriseId": 5,
+      "id": 284,
+      "parentId": 262,
+      "order": 1,
+      "obsId": null,
+      "name": "Feed Tank Area",
+      "description": null,
+      "code": "2302",
+      "lastUpdated": "2021-08-13T02:47:46.685635-05:00",
+      "_type": "wbs"
+    },
+    {
+      "enterpriseId": 5,
+      "id": 301,
+      "parentId": 262,
+      "order": 2,
+      "obsId": null,
+      "name": "Storage Tank Area",
+      "description": null,
+      "code": "2303",
+      "lastUpdated": "2021-08-13T02:47:46.695407-05:00",
+      "_type": "wbs"
+    },
+    {
+      "enterpriseId": 5,
+      "id": 318,
+      "parentId": 262,
+      "order": 3,
+      "obsId": null,
+      "name": "Utilities",
+      "description": null,
+      "code": "2304",
+      "lastUpdated": "2021-08-13T02:47:46.705141-05:00",
+      "_type": "wbs"
+    }
+  ]
+}

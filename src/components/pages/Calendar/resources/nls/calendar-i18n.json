@@ -1,0 +1,6 @@
+{
+  "@@locale": "en-us",
+  "startDateErrorMessage": "The start date cannot be greater than the end date.",
+  "startTimeErrorMessage": "The start time cannot be greater than the end date.",
+  "eventCreatedMessage": "New Calendar event created!!"
+}

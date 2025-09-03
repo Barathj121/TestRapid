@@ -1,0 +1,130 @@
+[
+  {
+    "gbuid": "gbuid.event.fb35c4f9eda745e9906a1ab758ca04dc",
+    "user": "Joe Smith",
+    "ttl": 2629800,
+    "status": "NEW",
+    "created": "2023-05-03T17: 13: 08+0000",
+    "active": true,
+    "flag": false,
+    "read": false,
+    "event": {
+      "Status": "NEW",
+      "MessageId": "gbuid_event_xyz123",
+      "MessageSummary": "Karla Quinlivan updated.",
+      "TaskCreator": "Joe Smith",
+      "MessageCreationDate": "1658887228958",
+      "TaskDetailsAvailableFlag": true,
+      "action": "Approve",
+      "details": {
+        "page": "approvals",
+        "params": "zzz"
+      },
+      "toasterData": {
+        "title": "Karla Quinlivan updated.",
+        "isApprovable": true,
+        "isNavigatable": true,
+        "_details": {
+          "page": "approvals",
+          "params": "zzz"
+        }
+      }
+    }
+  },
+  {
+    "gbuid": "gbuid.event.e5eae793244641cc896870fe30159080",
+    "user": "Joe Smith",
+    "ttl": 2629800,
+    "status": "UNREAD",
+    "created": "2023-05-03T17: 16: 53+0000",
+    "active": true,
+    "flag": false,
+    "read": false,
+    "event": {
+      "Status": "UNREAD",
+      "MessageId": "gbuid_event_abc789",
+      "MessageSummary": "Carl updated. unread",
+      "TaskCreator": "Joe Smith",
+      "MessageCreationDate": "1690423228958",
+      "TaskDetailsAvailableFlag": true,
+      "action": "Approve",
+      "details": {
+        "page": "approvals",
+        "params": "zzz"
+      },
+      "toasterData": {
+        "title": "Carl updated. unread",
+        "isApprovable": true,
+        "isNavigatable": true,
+        "_details": {
+          "page": "approvals",
+          "params": "zzz"
+        }
+      }
+    }
+  },
+  {
+    "gbuid": "gbuid.event.e5eae793244641cc896870fe30159082",
+    "user": "Bill Elon",
+    "ttl": 2629800,
+    "status": "UNREAD",
+    "created": "2023-05-03T17: 16: 53+0000",
+    "active": true,
+    "flag": false,
+    "read": false,
+    "event": {
+      "Status": "UNREAD",
+      "MessageId": "gbuid_event_abc790",
+      "MessageSummary": "Joe Smith",
+      "TaskCreator": "Bill Elon",
+      "MessageCreationDate": "1687831228958",
+      "TaskDetailsAvailableFlag": true,
+      "action": "dismiss",
+      "details": {
+        "page": "approvals",
+        "params": "zzz"
+      },
+      "toasterData": {
+        "title": "Joe Smith",
+        "isApprovable": false,
+        "isNavigatable": false,
+        "_details": {
+          "page": "approvals",
+          "params": "zzz"
+        }
+      }
+    }
+  },
+  {
+    "gbuid": "gbuid.event.e5eae793244641cc896870fe30159084",
+    "user": "James Dean",
+    "ttl": 2629800,
+    "status": "NEW",
+    "created": "2023-05-03T17: 16: 53+0000",
+    "active": true,
+    "flag": false,
+    "read": false,
+    "event": {
+      "Status": "NEW",
+      "MessageId": "gbuid_event_abc791",
+      "MessageSummary": "Carl updated.",
+      "TaskCreator": "James Dean",
+      "MessageCreationDate": "1690250428958",
+      "TaskDetailsAvailableFlag": true,
+      "action": "dismiss",
+      "details": {
+        "page": "approvals",
+        "params": "zzz"
+      },
+      "toasterData": {
+        "title": "Carl updated.",
+        "isApprovable": true,
+        "isNavigatable": true,
+        "_details": {
+          "page": "approvals",
+          "params": "zzz"
+        }
+      }
+    }
+  }
+]

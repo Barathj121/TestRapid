@@ -1,0 +1,101 @@
+{
+  "name": "demo-application",
+  "version": "0.0.0",
+  "description": "CLI for running webpack with vdom JET applications",
+  "dependencies": {
+    "@gbu/rapid-components": "~18.1.0",
+    "@gbu/rapid-extensibility": "~18.1.0",
+    "@gbu/rapid-pages": "~18.1.0",
+    "@gbu/rapid-providers": "~18.1.0",
+    "@gbu/rapid-pwa": "~18.1.0",
+    "@gbu/rapid-routing": "~18.1.0",
+    "@gbu/rapid-server": "~18.1.0",
+    "@gbu/rapid-translations": "~18.1.0",
+    "react-router-dom": "~6.22.3"
+  },
+  "devDependencies": {
+    "@faker-js/faker": "^7.6.0",
+    "@gbu/rapid-babel-preset": "~18.1.0",
+    "@gbu/rapid-commitlint-preset": "~18.1.0",
+    "@gbu/rapid-eslint-preset": "~18.1.0",
+    "@gbu/rapid-webpack": "~18.1.0",
+    "@mswjs/data": "^0.11.2",
+    "@testing-library/preact": "^3.2.3",
+    "@typescript-eslint/eslint-plugin": "^7.8.0",
+    "@typescript-eslint/parser": "^7.8.0",
+    "ajv": "^8.12.0",
+    "copy-webpack-plugin": "^12.0.2",
+    "cross-env": "^7.0.3",
+    "eslint": "^8.43.0",
+    "eslint-config-preact": "^1.3.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-testing-library": "^5.10.2",
+    "graphql": "^16.6.0",
+    "history": "^5.3.0",
+    "http-server": "^14.1.0",
+    "husky": "^8.0.3",
+    "lint-staged": "^13.2.0",
+    "msw": "^1.2.3",
+    "npm-run-all": "^4.1.5",
+    "patch-package": "^6.5.1",
+    "prettier": "^3.2.5",
+    "regenerator-runtime": "^0.14.1",
+    "source-map-explorer": "^2.5.3",
+    "style-inject": "^0.3.0",
+    "typedoc": "^0.27.9",
+    "@gbu/rapid-cypress-preset": "18.1.0",
+    "cypress": "14.5.3",
+    "eslint-plugin-cypress": "^2.15.1",
+    "@gbu/rapid-jest-preset": "18.1.0",
+    "eslint-plugin-jest": "^28.3.0",
+    "eslint-plugin-jest-dom": "^5.4.0"
+  },
+  "peerDependencies": {
+    "@oracle/oraclejet": "~18.1.0",
+    "@oracle/ojet-cli": "~18.1.0",
+    "typescript": "~5.7.0",
+    "cypress": "14.5.3"
+  },
+  "scripts": {
+    "build": "ojet build --sass=false",
+    "build:release": "ojet build --release --sass=false",
+    "format": "prettier --write '**/*.{js,json,css,md,ts,tsx,html}'",
+    "format:check": "prettier --check '**/*.{js,json,css,md,ts,tsx,html}'",
+    "format:files": "prettier --write",
+    "lint": "eslint --max-warnings 0 --ignore-path .gitignore --ignore-path .eslintignore \"**/*.js\" \"**/*.ts\" \"**/*.tsx\"",
+    "lint:fix": "npm run lint -- --fix --cache",
+    "patch:package": "patch-package",
+    "postinstall": "npm run patch:package",
+    "prepare": "husky install",
+    "restore": "ojet restore --exchange-only",
+    "start": "ojet serve --sass=false",
+    "start:static": "cross-env GBU_RAPID_SERVER_HOST=0.0.0.0 node server.cjs",
+    "test:functional:start": "cypress open --e2e --browser chrome",
+    "test:functional:run": "cypress run --browser chrome --headless",
+    "test:functional:component:run": "cypress run --component --browser chrome --headless",
+    "test:functional:component:watch": "cypress open --component --browser chrome",
+    "test:functional": "cross-env NO_PROXY=localhost,127.0.0.1,*.oraclecorp.com,*.us.oracle.com,.alm.oraclecorp.com,alm.oraclecorp.com,.oraclecorp.com,.us.oracle.com,*.oraclevcn.com HTTP_PROXY=http://www-proxy-hqdc.us.oracle.com:80/ run-p --race start:static test:functional:run",
+    "test": "npm run test:unit && npm run test:functional",
+    "test:unit": "jest",
+    "test:unit:watch": "jest --watch",
+    "test:unit:watch:coverage": "jest --coverage --watch",
+    "test:unit:coverage": "jest --coverage"
+  },
+  "husky": {
+    "hooks": {
+      "pre-commit": "lint-staged",
+      "commit-msg": "npx --no -- commitlint --edit $1"
+    }
+  },
+  "engines": {
+    "node": ">=16.9.1"
+  },
+  "config": {
+    "commitizen": {
+      "path": "./node_modules/cz-conventional-changelog"
+    }
+  },
+  "overrides": {
+    "@types/minimatch@6.0.0": "5.1.2"
+  }
+}

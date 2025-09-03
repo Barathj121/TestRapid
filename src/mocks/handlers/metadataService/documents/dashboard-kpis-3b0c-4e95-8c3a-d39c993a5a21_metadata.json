@@ -1,0 +1,52 @@
+{
+  "data": [
+    {
+      "id": "inventoryLevels",
+      "title": "Inventory Levels",
+      "metric": "8.1",
+      "meta": "Current month",
+      "primaryPanelWidth": "half",
+      "performanceTitle": "Performance Title",
+      "badge": {
+        "status": "warning",
+        "text": "Warning"
+      }
+    },
+    {
+      "id": "software",
+      "title": "Software",
+      "metric": "$396K",
+      "meta": "Current month",
+      "badge": {
+        "status": "success",
+        "text": "Success"
+      }
+    },
+    {
+      "id": "transportation",
+      "title": "Transportation",
+      "metric": "$105k",
+      "meta": "Current month"
+    },
+    {
+      "id": "electronics",
+      "title": "Electronics",
+      "metric": "$117k",
+      "meta": "Current month",
+      "badge": {
+        "status": "danger",
+        "text": "Critical"
+      }
+    },
+    {
+      "id": "emptyContent",
+      "title": "Empty Content",
+      "metric": "$117k",
+      "meta": "Current month",
+      "badge": {
+        "status": "info",
+        "text": "Information"
+      }
+    }
+  ]
+}

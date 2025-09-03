@@ -1,0 +1,57 @@
+/*
+    Document   : override
+    Created on : <date>
+    Author     : <author>
+    Description:
+        This is where any of your application specific styles should be included
+*/
+@import url('https://static.oracle.com/cdn/fnd/gallery/2510.0.1/OracleFont/OracleFont.min.css');
+@import url('https://static.oracle.com/cdn/fnd/gallery/2510.0.1/images/iconfont/ojuxgallerybundle.min.css');
+/* oj-sp styles */
+@import url('https://static.oracle.com/cdn/spectra-ui/oj-sp/2510.0.3/spectra-shell/oj-sp-shell-bundle.css');
+
+:root {
+  --light-palette-lilac-10: #f8f9ff;
+  --light-palette-lilac-20: #f2f4fe;
+  --light-palette-lilac-30: #ebeffe;
+  --light-palette-lilac-40: #dbe1f5;
+  --light-palette-lilac-50: #c6cfeb;
+  --light-palette-lilac-60: #adb6d2;
+  --light-palette-lilac-70: #a0a9c5;
+  --light-palette-lilac-80: #8f98b7;
+  --light-palette-lilac-90: #7c85a4;
+  --light-palette-lilac-100: #6b7494;
+  --light-palette-lilac-110: #606988;
+  --light-palette-lilac-120: #585f80;
+  --light-palette-lilac-130: #4f5573;
+  --light-palette-lilac-140: #464c68;
+  --light-palette-lilac-150: #3c425b;
+  --light-palette-lilac-160: #30364c;
+  --light-palette-lilac-170: #2a2d3f;
+  --light-palette-lilac-180: #1b1f2b;
+  --light-palette-lilac-190: #13151d;
+  /* 
+    SDGBURWA-239: GbuGeneralOverview page pageHeader getting sticky instead of only ContextualInfo
+    Spectra bug - SPECTRAUI-53400: Fix will be available in Spectra 25A
+    This rule will be removed when RAPID is on Spectra 25A
+  */
+  --oj-sp-shell-banner-height: 0px;
+}
+
+.oj-sp-rw-ask-oracle-expanded-container {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  z-index: var(--settings-z-index--ask-oracle-expander);
+
+  width: 100vw;
+  height: 100vh;
+}
+
+.oj-gbu-page-body {
+  min-height: 100vh;
+}
+
+.gbu-util-unset {
+  all: unset;
+}

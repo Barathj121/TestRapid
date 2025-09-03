@@ -1,0 +1,26 @@
+export default [
+  {
+    enterpriseId: 5,
+    id: 229,
+    parentId: 228,
+    order: 0,
+    obsId: 40741,
+    name: 'Engineering & Design',
+    description: null,
+    code: '1000',
+    lastUpdated: '2023-02-02T20:03:27.558452-06:00',
+    _type: 'wbs',
+  },
+  {
+    enterpriseId: 5,
+    id: 234,
+    parentId: 228,
+    order: 1,
+    obsId: null,
+    name: 'Construction',
+    description: null,
+    code: '2000',
+    lastUpdated: '2022-10-13T16:40:20.962284-05:00',
+    _type: 'wbs',
+  },
+];

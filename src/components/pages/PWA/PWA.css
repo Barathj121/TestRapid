@@ -1,0 +1,22 @@
+.text-area-container {
+  height: 190px;
+  width: 100%;
+}
+
+.save-file-button {
+  display: none;
+}
+
+.grid-section {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2em;
+}
+
+.section-grid-area {
+  grid-area: 1 / 1 / 2 / 3;
+}
+
+.preview {
+  max-width: 100%;
+}

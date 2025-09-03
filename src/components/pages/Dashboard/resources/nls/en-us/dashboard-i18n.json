@@ -1,0 +1,4 @@
+{
+  "@@locale": "en-us",
+  "layoutMessage": "Invalid number of layouts. Must be 0, 1, 3 or 5."
+}

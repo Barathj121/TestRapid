@@ -1,0 +1,37 @@
+{
+  "compileOnSave": true,
+  "compilerOptions": {
+    "baseUrl": ".",
+    "rootDir": ".",
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "sourceMap": true,
+    "skipLibCheck": true,
+    "target": "ES2021",
+    "module": "esnext",
+    "moduleResolution": "bundler",
+    "jsx": "react-jsx",
+    "jsxImportSource": "preact",
+    "ignoreDeprecations": "5.0",
+    "verbatimModuleSyntax": true,
+    "strictNullChecks": true,
+    "lib": ["esnext", "es2015", "ES2017", "dom", "es2015.iterable", "esnext.asynciterable", "dom.iterable"],
+    "typeRoots": ["./node_modules/@oracle/oraclejet/dist/types", "./node_modules/@types", "./types"],
+    "paths": {
+      "react": ["./node_modules/preact/compat/"],
+      "react-dom": ["./node_modules/preact/compat/"],
+      "oj-c/*": ["./node_modules/@oracle/oraclejet-core-pack/oj-c/types/*"],
+      "ojs/*": ["./node_modules/@oracle/oraclejet/dist/types/*"],
+      "oj-gbu-comp/*": ["./node_modules/@gbu/rapid-jet/exchange_components/oj-gbu-comp/types/*"],
+      "oj-dynamic/*": ["./node_modules/@gbu/rapid-jet/exchange_components/oj-dynamic/types/*"],
+      "oj-sp/*": ["./node_modules/@gbu/rapid-jet/exchange_components/oj-sp/types/*"],
+      "@oracle/oraclejet-preact/*": ["./node_modules/@oracle/oraclejet-preact/types/*"]
+    },
+    "noEmitOnError": false,
+    "experimentalDecorators": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true
+  },
+  "include": ["**/*.ts", "**/*.tsx"],
+  "exclude": ["**/dist/**", "**/node_modules/**", "**/files/**", "**/cypress/**", "./cypress.config.ts", "**/*.stories.tsx", "**/web/**"]
+}

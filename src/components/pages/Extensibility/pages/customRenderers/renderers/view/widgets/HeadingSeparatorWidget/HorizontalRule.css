@@ -1,0 +1,10 @@
+.oj-gbu-horizontal-rule {
+  height: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.oj-gbu-horizontal-rule hr {
+  border-width: 2px;
+  width: 100%;
+}

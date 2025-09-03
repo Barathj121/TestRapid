@@ -1,0 +1,13 @@
+oj-sp-visual-space-page
+  .oj-sp-visual-space-collection-panel
+  .oj-sp-visual-space-search
+  #visualSpacePageSmartSearch
+  .oj-sp-smart-filters-search-bar-wrapper
+  div.oj-sp-smart-filters-search-bar {
+  min-width: 100%;
+}
+
+.thematic-map {
+  height: 100vh;
+  width: 100%;
+}

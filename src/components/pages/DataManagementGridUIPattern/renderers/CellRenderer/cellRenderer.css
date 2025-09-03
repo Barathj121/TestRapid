@@ -1,0 +1,269 @@
+:root {
+  --cell-renderer-level-color-0: var(--light-palette-lilac-170);
+  --cell-renderer-level-color-1: var(--light-palette-lilac-150);
+  --cell-renderer-level-color-2: var(--light-palette-lilac-130);
+  --cell-renderer-level-color-3: var(--light-palette-lilac-110);
+  --cell-renderer-level-color-4: var(--light-palette-lilac-90);
+  --cell-renderer-level-color-5: var(--light-palette-lilac-70);
+  --cell-renderer-level-color-6: var(--light-palette-lilac-50);
+  --cell-renderer-level-color-7: var(--light-palette-lilac-30);
+  --cell-renderer-level-color-8: var(--light-palette-lilac-10);
+  --cell-renderer-border-color: #dfdddc;
+}
+
+oj-data-grid {
+  --oj-collection-grid-cell-padding-vertical: 0;
+  --oj-collection-grid-cell-padding-horizontal: 0;
+}
+
+.cell-renderer {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+.cell-renderer-border::before {
+  content: '';
+  border: 0.03125rem solid var(--cell-renderer-border-color);
+  border-left: none;
+  border-bottom: none;
+  box-sizing: border-box;
+  width: inherit;
+  height: inherit;
+  position: absolute;
+}
+
+.oj-datagrid-cell + .oj-datagrid-cell .cell-renderer-border::before {
+  border-bottom: none;
+}
+
+a + .cell-renderer-border::before {
+  border-left: none;
+}
+
+.cell-renderer-border-clipped {
+  clip-path: polygon(
+    0 0,
+    0% 100%,
+    0.065rem 100%,
+    0.065rem 0.065rem,
+    calc(100% - 0.065rem) 0.065rem,
+    calc(100% - 0.065rem) calc(100% - 0.065rem),
+    0.065rem calc(100% - 0.065rem),
+    0px 100%,
+    100% 100%,
+    100% 0%
+  );
+}
+
+.cell-renderer-content {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  color: inherit;
+  padding-inline-start: 0.5rem;
+}
+
+.banded-renderer {
+  padding-left: initial;
+}
+.banded-renderer::before {
+  content: '';
+  border-right: 0.03125rem solid var(--cell-renderer-border-color);
+  box-sizing: border-box;
+  width: inherit;
+  height: inherit;
+  position: absolute;
+}
+
+a.cell-renderer-content {
+  text-decoration: none;
+}
+a.cell-renderer-content:active {
+  color: inherit;
+}
+
+.level-bands {
+  display: inline-block;
+  height: 100%;
+  padding-inline-end: 0.5rem;
+}
+
+html[dir='rtl'] .level-bands {
+  transform: rotate(180deg);
+  padding-inline-end: 0;
+}
+
+span.oj-component-icon {
+  position: relative;
+  left: 4px;
+  color: inherit;
+}
+
+html[dir='rtl'] span.oj-component-icon {
+  left: 0;
+  right: 4px;
+}
+
+.level-bands::before {
+  content: '';
+  display: inline-block;
+  width: inherit;
+  height: inherit;
+  background: repeating-linear-gradient(
+    to right,
+    var(--cell-renderer-level-color-1, #3c425b) 10px,
+    var(--cell-renderer-level-color-1, #3c425b) 19px,
+    var(--cell-renderer-border-color, #dfdddc) 20px,
+
+    var(--cell-renderer-level-color-2, #4f5573) 20px,
+    var(--cell-renderer-level-color-2, #4f5573) 29px,
+    var(--cell-renderer-border-color, #dfdddc) 30px,
+
+    var(--cell-renderer-level-color-3, #606988) 30px,
+    var(--cell-renderer-level-color-3, #606988) 39px,
+    var(--cell-renderer-border-color, #dfdddc) 40px,
+
+    var(--cell-renderer-level-color-4, #7c85a4) 40px,
+    var(--cell-renderer-level-color-4, #7c85a4) 49px,
+    var(--cell-renderer-border-color, #dfdddc) 50px,
+
+    var(--cell-renderer-level-color-5, #a0a9c5) 50px,
+    var(--cell-renderer-level-color-5, #a0a9c5) 59px,
+    var(--cell-renderer-border-color, #dfdddc) 60px,
+
+    var(--cell-renderer-level-color-6, #c6cfeb) 60px,
+    var(--cell-renderer-level-color-6, #c6cfeb) 69px,
+    var(--cell-renderer-border-color, #dfdddc) 70px,
+
+    var(--cell-renderer-level-color-7, #ebeffe) 70px,
+    var(--cell-renderer-level-color-7, #ebeffe) 79px,
+    var(--cell-renderer-border-color, #dfdddc) 80px,
+
+    var(--cell-renderer-level-color-8, #f8f9ff) 80px,
+    var(--cell-renderer-level-color-8, #f8f9ff) 89px,
+    var(--cell-renderer-border-color, #dfdddc) 90px,
+
+    var(--cell-renderer-level-color-0, #2a2d3f) 90px,
+    var(--cell-renderer-level-color-0, #2a2d3f) 99px,
+    var(--cell-renderer-border-color, #dfdddc) 100px
+  );
+}
+
+.level-0 > .cell-renderer-border::before {
+  border-right: none;
+  border-left: none;
+  border-bottom: none;
+}
+
+.level-0 {
+  background: var(--cell-renderer-level-color-0);
+  color: white;
+}
+.level-0 .cell-renderer-border::before,
+.level-0.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-0 .banded-renderer::before,
+.level-0.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-1 {
+  background: var(--cell-renderer-level-color-1);
+  color: white;
+}
+.level-1 .cell-renderer-border::before,
+.level-1.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-1 .banded-renderer::before,
+.level-1.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-2 {
+  background: var(--cell-renderer-level-color-2);
+  color: white;
+}
+.level-2 .cell-renderer-border::before,
+.level-2.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-2 .banded-renderer::before,
+.level-2.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-3 {
+  background: var(--cell-renderer-level-color-3);
+  color: white;
+}
+.level-3 .cell-renderer-border::before,
+.level-3.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-3 .banded-renderer::before,
+.level-3.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-4 {
+  background: var(--cell-renderer-level-color-4);
+}
+.level-4 .cell-renderer-border::before,
+.level-4.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-4 .banded-renderer::before,
+.level-4.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-5 {
+  background: var(--cell-renderer-level-color-5);
+}
+.level-5 .cell-renderer-border::before,
+.level-5.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-5 .banded-renderer::before,
+.level-5.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-6 {
+  background: var(--cell-renderer-level-color-6);
+}
+.level-6 .cell-renderer-border::before,
+.level-6.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-6 .banded-renderer::before,
+.level-6.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-7 {
+  background: var(--cell-renderer-level-color-7);
+}
+.level-7 .cell-renderer-border::before,
+.level-7.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-7 .banded-renderer::before,
+.level-7.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}
+
+.level-8 {
+  background: var(--cell-renderer-level-color-8);
+}
+.level-8 .cell-renderer-border::before,
+.level-8.cell-renderer-border::before {
+  border-color: var(--cell-renderer-border-color);
+}
+.level-8 .banded-renderer::before,
+.level-8.banded-renderer::before {
+  border-right-color: var(--cell-renderer-border-color);
+}

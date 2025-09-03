@@ -1,0 +1,14 @@
+.data-management-grid-ui-pattern {
+  height: 100%;
+  width: 100%;
+  --oj-collection-grid-cell-padding: 0;
+}
+.data-management-grid-ui-pattern div.oj-datagrid-cell {
+  border-width: 0;
+}
+.data-management-grid-ui-pattern div.oj-datagrid-row-header-cell {
+  border-width: 0;
+}
+.data-management-grid-ui-pattern div.oj-datagrid-row-end-header-cell {
+  border-width: 0;
+}

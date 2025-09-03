@@ -1,0 +1,53 @@
+{
+  "data": {
+    "name": "Kenneth Walker",
+    "email": "sendmail-test-discard@oracle.com",
+    "lastUpdated": "Mar 4, 2021",
+    "costCentre": "Oracle Design",
+    "jobDetails": "Manager, Quality Assurance",
+    "jobDescription": "Please enter the description details.",
+    "employerName": "Oracle",
+    "salary": "0.00",
+    "bonus": "0.00",
+    "phone": { "internationalDialingCode": "+1", "subscriberNumber": "1234567890", "extensionNumber": "1234", "countryCode": "US" },
+    "empHistory": {
+      "step5": {
+        "name": "Oracle",
+        "position": "Sr Principal QA Engineer",
+        "startDate": "2018-07-06T23:55:22.119Z",
+        "endDate": "",
+        "readonly": false,
+        "ref": "Peter Knapp",
+        "description": "Please enter the description details."
+      },
+      "step6": {
+        "name": "Oracle",
+        "position": "Principal QA Engineer",
+        "startDate": "2016-05-04T23:55:22.119Z",
+        "endDate": "2018-07-06T23:55:22.119Z",
+        "readonly": true,
+        "ref": "Timothy Connors",
+        "description": "Please enter the description details."
+      },
+      "step7": {
+        "name": "Oracle",
+        "position": "Senior QA Engineer",
+        "startDate": "2014-03-02T23:55:22.119Z",
+        "endDate": "2016-05-04T23:55:22.119Z",
+        "readonly": true,
+        "ref": "Peter Knapp",
+        "description": "Please enter the description details."
+      },
+      "step8": {
+        "name": "Oracle",
+        "position": "QA Engineer",
+        "startDate": "2013-02-01T23:55:22.119Z",
+        "endDate": "2014-03-02T23:55:22.119Z",
+        "readonly": true,
+        "ref": "Camille Heiden",
+        "description": "Please enter the description details."
+      }
+    },
+    "comments": "Please enter the description details."
+  }
+}

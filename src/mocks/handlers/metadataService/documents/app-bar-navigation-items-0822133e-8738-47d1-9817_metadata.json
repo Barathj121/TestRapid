@@ -1,0 +1,149 @@
+{
+  "navigationItems": [
+    {
+      "label": "Home",
+      "url": "/home",
+      "id": "home"
+    },
+    {
+      "label": "Welcome",
+      "url": "/welcome",
+      "id": "welcome"
+    },
+    {
+      "label": "Canvas",
+      "url": "/canvas-diagram-builder",
+      "id": "canvas-diagram-builder"
+    },
+    {
+      "label": "Dashboard",
+      "url": "/dashboard",
+      "id": "dashboard"
+    },
+    {
+      "label": "Guided Process",
+      "url": "/guided-process",
+      "id": "guided-process"
+    },
+    {
+      "label": "Guided Process Drawer",
+      "url": "/guided-process-drawer",
+      "id": "guided-process-drawer"
+    },
+    {
+      "label": "Basic Page",
+      "url": "/basic",
+      "id": "basic"
+    },
+    {
+      "label": "Bottom Drawer",
+      "url": "/bottom-drawer",
+      "id": "bottom-drawer"
+    },
+    {
+      "label": "Item Overview",
+      "url": "/item-overview-main-page",
+      "id": "item-overview-main-page"
+    },
+    {
+      "label": "Simple Create Edit",
+      "url": "/simple-create-edit",
+      "id": "simple-create-edit"
+    },
+    {
+      "label": "Advanced Create Edit",
+      "url": "/advanced-create-edit",
+      "id": "advanced-create-edit"
+    },
+    {
+      "label": "Extensibility",
+      "url": "/extensibility-simple",
+      "id": "extensibility"
+    },
+    {
+      "label": "Smart Search and Filter Pattern",
+      "url": "/smart-search-filter",
+      "id": "smart-search-filter"
+    },
+    {
+      "label": "Smart Search Page - Simple",
+      "url": "/smart-search-page-simple",
+      "id": "smart-search-page-simple"
+    },
+    {
+      "label": "Smart Search Page - Services Demo",
+      "url": "/smart-search-page-services-demo",
+      "id": "smart-search-page-services-demo"
+    },
+    {
+      "label": "Smart Search Page - Bookmarkable Context & Filters",
+      "url": "/smart-search-page-bookmarkable-context",
+      "id": "smart-search-page-bookmarkable-context"
+    },
+    {
+      "label": "Smart Search Page - Custom Filter",
+      "url": "/smart-search-page-custom-filter",
+      "id": "smart-search-page-custom-filter"
+    },
+    {
+      "label": "Visual Space Page",
+      "url": "/visual-space-page",
+      "id": "visual-space-page"
+    },
+    {
+      "label": "Create Edit Drawer",
+      "url": "/create-edit-drawer",
+      "id": "create-edit-drawer"
+    },
+    {
+      "label": "General Overview",
+      "url": "/general-overview",
+      "id": "general-overview"
+    },
+    {
+      "label": "Section Edit",
+      "url": "/section-edit",
+      "id": "section-edit"
+    },
+    {
+      "label": "App Bar Example",
+      "url": "/app-bar",
+      "id": "app-bar"
+    },
+    {
+      "label": "Dynamic Dashboard",
+      "url": "/dynamic-dashboard",
+      "id": "dynamic-dashboard"
+    },
+    {
+      "label": "Add Tiles View",
+      "url": "/add-tiles-view",
+      "id": "add-tiles-view"
+    },
+    {
+      "label": "Collection Detail",
+      "url": "/collection-detail",
+      "id": "collection-detail"
+    },
+    {
+      "label": "Data Management Grid Pattern",
+      "url": "/data-management-grid-pattern",
+      "id": "data-management-grid-pattern"
+    },
+    {
+      "label": "Foldout Layout Horizontal",
+      "url": "/foldout-layout-horizontal",
+      "id": "foldout-layout-horizontal"
+    },
+    {
+      "label": "Foldout Layout Vertical",
+      "url": "/foldout-layout-vertical",
+      "id": "foldout-layout-vertical"
+    },
+    {
+      "label": "PWA",
+      "url": "/pwa",
+      "id": "pwa"
+    }
+  ]
+}

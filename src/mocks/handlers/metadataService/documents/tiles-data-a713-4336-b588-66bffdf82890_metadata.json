@@ -1,0 +1,60 @@
+{
+  "data": [
+    {
+      "id": "add-tile-00",
+      "image": "/assets/images/add-tiles-view/AddCardTileImage.png",
+      "state": "New",
+      "stateStyle": "info",
+      "selectedState": false,
+      "favoriteState": false,
+      "favoriteVisible": true,
+      "loaded": true,
+      "label": "Card Title",
+      "shortDescription": "Description Title Here",
+      "longDescription": "Some more description about the card here. It will hold longer description that you can ever expect.",
+      "tileSize": [
+        {
+          "label": "",
+          "size": "1 x 1"
+        }
+      ]
+    },
+    {
+      "id": "add-tile-01",
+      "image": "/assets/images/add-tiles-view/AddCardTileImage.png",
+      "state": "",
+      "selectedState": false,
+      "favoriteState": false,
+      "favoriteVisible": true,
+      "loaded": true,
+      "label": "Card Title",
+      "shortDescription": "Description Title Here",
+      "longDescription": "Some more description about the card here. It will hold longer description that you can ever expect.",
+      "tileSize": [
+        {
+          "label": "",
+          "size": "1 x 1"
+        }
+      ]
+    },
+    {
+      "id": "add-tile-02",
+      "image": "/assets/images/add-tiles-view/AddCardTileImage.png",
+      "state": "New",
+      "stateStyle": "info",
+      "selectedState": false,
+      "favoriteState": false,
+      "favoriteVisible": true,
+      "loaded": true,
+      "label": "Card Title",
+      "shortDescription": "Description Title Here",
+      "longDescription": "Some more description about the card here. It will hold longer description that you can ever expect.",
+      "tileSize": [
+        {
+          "label": "",
+          "size": "1 x 1"
+        }
+      ]
+    }
+  ]
+}

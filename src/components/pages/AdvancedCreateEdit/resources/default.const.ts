@@ -1,0 +1,15 @@
+export const DEFAULT_TRANSLATION = {
+  componentPalettePanelMainLabel: 'Component Palette',
+  componentPalettePanelSearchTitle: 'Search components',
+  propertiesPanelMainLabel: 'Properties',
+  propertiesPanelSecondaryLabelDefault: '',
+  toolbarPanelMainLabel: 'RAPID Extensibility',
+  toolbarPanelExitButtonLabel: 'Exit',
+  toolbarPanelExitButtonTitle: 'Exit extensibility',
+  toolbarPanelPublishButtonLabel: 'Publish',
+  toolbarPanelPublishButtonTitle: 'Publish changes',
+  toolbarPanelPreviewButtonLabel: 'Preview',
+  toolbarPanelPreviewButtonTitle: 'Preview changes',
+  toolbarPanelUndoButtonTitle: 'Undo changes',
+  toolbarPanelRedoButtonTitle: 'Redo changes',
+};

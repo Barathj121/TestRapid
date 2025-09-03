@@ -1,0 +1,150 @@
+oj-sp-ask-oracle .oj-sp-rw-ask-oracle-page-container {
+  padding-bottom: 0;
+}
+
+.gbu-carousel {
+  transition: 1s;
+  display: flex;
+  background-image: url("../../../images/carousel/carousel-bg.png");
+  background-position: 0 0;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+
+  &:before {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    background-color: inherit;
+    content: ' ';
+  }
+
+  &--orange {
+    background-color: rgba(255, 130, 0, 0.5);
+    background-position: -200px 0;
+  }
+
+  // To support accessibilty zoom requirement of 200% and 400%
+  @media only screen and (max-width: 720px)  {
+    overflow: auto; 
+  }
+}
+
+.gbu-carousel-item {
+  flex-grow: 1;
+  align-items: center;
+  max-width: 1517px;
+  margin: auto;
+  opacity: 0;
+  display: none;
+  flex-wrap: nowrap;
+  box-sizing: border-box;
+  column-gap: 25px;
+
+  &--active {
+    opacity: 1;
+    display: flex;
+  }
+}
+
+.gbu-carousel-control {
+  position: absolute;
+  bottom: 5px;
+  z-index: 1;
+}
+
+.gbu-progress-container {
+  height: 30px;
+  margin: 0 5px;
+  cursor: pointer;
+}
+
+.transparent {
+  border: 1px solid #fff;
+  background-color: transparent;
+}
+
+.gbu-progress {
+   width: 25px;
+   height: 5px;
+   border-radius: 20px;
+
+  &--complete {
+    background-color: #fff;
+  }
+}
+
+.gbu-carousel-slide-text {
+  width: 100%;
+  transform: translate(50px, 0px);
+  transition: 1s;
+
+  &--animate {
+    transform: translate(0, 0);
+  }
+}
+
+.gbu-carousel-slide-text-title {
+  color: #FFF;
+  max-width: 710px;
+  font-size: 4.5rem;
+  line-height: 1.15em;
+  font-weight: 700;
+
+  @media screen and (max-width: 600px) {
+    font-size: 3.5rem;
+    width: 350px
+  }
+}
+
+.gbu-carousel-slide-text-subtitle {
+  color: #FFF;
+  margin-top: 1.5em;
+  font-weight: 600;
+  width: 550px;
+
+  @media screen and (max-width: 600px) {
+    width: 350px;
+  }
+}
+
+.gbu-carousel-text-item {
+  padding-left: 50px;
+
+  @media screen and (max-width: 600px) {
+    padding-left: 20px;
+  }
+}
+
+#gbu-carousel-item-1 {
+
+  & .gbu-carousel-slide-text-title {
+    width: 550px;
+
+    @media screen and (max-width: 600px) {
+      font-size: 3.5rem;
+      width: 350px
+    }
+  }
+}
+
+.gbu-item-demo-card-content {
+  color: black;
+  padding: 2rem;
+  min-width: 266px;
+
+  @media screen and (min-width: 601px) {
+    width: 350px;
+  }
+}
+
+#gbu-item-action-card {
+  cursor: default;
+
+  & p:last-child {
+    margin: 0;
+  }
+}

@@ -1,0 +1,295 @@
+{
+  "data": [
+    {
+      "id": "1",
+      "launcherText": "Chris Black",
+      "primaryText": "Chris Black",
+      "secondaryText": "Oracle Cloud Infrastructure GTM Channel Director EMEA",
+      "location": "Bangalore,India",
+      "lastName": "Khandelwal",
+      "startDate": "2014-02-01",
+      "navigationAction": {
+        "display": "on"
+      },
+      "primaryActions": [
+        {
+          "id": "Primary Action 1",
+          "label": "Profile",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 2",
+          "label": "More Details",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 3",
+          "label": "Action 3",
+          "display": "on"
+        }
+      ],
+      "avatar": {
+        "src": "1"
+      },
+      "icon": "oj-ux-ico-emoji-smile"
+    },
+    {
+      "id": "2",
+      "launcherText": "Christine Cooper",
+      "primaryText": "Christine Cooper",
+      "secondaryText": "Senior Principal Escalation Manager",
+      "location": "Bangalore,India",
+      "lastName": "Khandelwal",
+      "startDate": "2014-02-01",
+      "avatar": {
+        "src": "2"
+      },
+      "icon": "oj-ux-ico-emoji-smile",
+      "primaryActions": [
+        {
+          "id": "Primary Action 1",
+          "label": "Profile",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 2",
+          "label": "More Details",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 3",
+          "label": "Action 3",
+          "display": "on"
+        }
+      ],
+      "navigationAction": {
+        "display": "on"
+      },
+      "primaryContent": {
+        "type": "a",
+        "props": {
+          "role": "button",
+          "aria-haspopup": "dialog",
+          "href": "#",
+          "children": "Christine Cooper",
+          "class": "oj-sp-contextual-information-popup-launcher-link"
+        }
+      }
+    },
+    {
+      "id": "3",
+      "launcherText": "Chris Benalamore",
+      "primaryText": "Chris Benalamore",
+      "secondaryText": "Area Business Operations Director EMEA & JAPAC",
+      "location": "Bangalore,India",
+      "lastName": "Khandelwal",
+      "startDate": "2014-02-01",
+      "avatar": {
+        "src": "3"
+      },
+      "icon": "oj-ux-ico-emoji-smile",
+      "primaryActions": [
+        {
+          "id": "Primary Action 1",
+          "label": "Profile",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 2",
+          "label": "More Details",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 3",
+          "label": "Action 3",
+          "display": "on"
+        }
+      ],
+      "navigationAction": {
+        "display": "on"
+      },
+      "primaryContent": {
+        "type": "a",
+        "props": {
+          "role": "button",
+          "aria-haspopup": "dialog",
+          "href": "#",
+          "children": "Chris Benalamore",
+          "class": "oj-sp-contextual-information-popup-launcher-link"
+        }
+      }
+    },
+    {
+      "id": "4",
+      "launcherText": "Christopher Johnson",
+      "primaryText": "Christopher Johnson",
+      "secondaryText": "Vice-President HCM Application Development",
+      "location": "Bangalore,India",
+      "lastName": "Khandelwal",
+      "startDate": "2014-02-01",
+      "avatar": {
+        "src": "1"
+      },
+      "icon": "oj-ux-ico-emoji-smile",
+      "primaryActions": [
+        {
+          "id": "Primary Action 1",
+          "label": "Profile",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 2",
+          "label": "More Details",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 3",
+          "label": "Action 3",
+          "display": "on"
+        }
+      ],
+      "navigationAction": {
+        "display": "on"
+      },
+      "primaryContent": {
+        "type": "a",
+        "props": {
+          "role": "button",
+          "aria-haspopup": "dialog",
+          "href": "#",
+          "children": "Christopher Johnson",
+          "class": "oj-sp-contextual-information-popup-launcher-link"
+        }
+      }
+    },
+    {
+      "id": "5",
+      "launcherText": "Samire Christian",
+      "primaryText": "Samire Christian",
+      "secondaryText": "Consulting Project Technical Manager",
+      "location": "Bangalore,India",
+      "lastName": "Khandelwal",
+      "startDate": "2014-02-01",
+      "avatar": {
+        "src": "2"
+      },
+      "icon": "oj-ux-ico-emoji-smile",
+      "primaryActions": [
+        {
+          "id": "Primary Action 1",
+          "label": "Profile",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 2",
+          "label": "More Details",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 3",
+          "label": "Action 3",
+          "display": "on"
+        }
+      ],
+      "navigationAction": {
+        "display": "on"
+      },
+      "primaryContent": {
+        "type": "a",
+        "props": {
+          "role": "button",
+          "aria-haspopup": "dialog",
+          "href": "#",
+          "children": "Samire Christian",
+          "class": "oj-sp-contextual-information-popup-launcher-link"
+        }
+      }
+    },
+    {
+      "id": "6",
+      "launcherText": "Kurt Marchris",
+      "primaryText": "Kurt Marchris",
+      "secondaryText": "Customer Service Analyst",
+      "location": "Bangalore,India",
+      "lastName": "Khandelwal",
+      "startDate": "2014-02-01",
+      "avatar": {
+        "src": "3"
+      },
+      "icon": "oj-ux-ico-emoji-smile",
+      "primaryActions": [
+        {
+          "id": "Primary Action 1",
+          "label": "Profile",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 2",
+          "label": "More Details",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 3",
+          "label": "Action 3",
+          "display": "on"
+        }
+      ],
+      "navigationAction": {
+        "display": "on"
+      },
+      "primaryContent": {
+        "type": "a",
+        "props": {
+          "role": "button",
+          "aria-haspopup": "dialog",
+          "href": "#",
+          "children": "Kurt Marchris",
+          "class": "oj-sp-contextual-information-popup-launcher-link"
+        }
+      }
+    },
+    {
+      "id": "7",
+      "launcherText": "Zelda Christian Cooperman",
+      "primaryText": "Zelda Christian Cooperman",
+      "secondaryText": "Senior Principal Escalation Manager",
+      "location": "Bangalore,India",
+      "lastName": "Khandelwal",
+      "startDate": "2014-02-01",
+      "avatar": {
+        "src": "1"
+      },
+      "icon": "oj-ux-ico-emoji-smile",
+      "primaryActions": [
+        {
+          "id": "Primary Action 1",
+          "label": "Profile",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 2",
+          "label": "More Details",
+          "display": "on"
+        },
+        {
+          "id": "Primary Action 3",
+          "label": "Action 3",
+          "display": "on"
+        }
+      ],
+      "navigationAction": {
+        "display": "on"
+      },
+      "primaryContent": {
+        "type": "a",
+        "props": {
+          "role": "button",
+          "aria-haspopup": "dialog",
+          "href": "#",
+          "children": "Zelda Christian Cooperman",
+          "class": "oj-sp-contextual-information-popup-launcher-link"
+        }
+      }
+    }
+  ]
+}

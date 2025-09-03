@@ -1,0 +1,186 @@
+{
+  "organizationInfo": {
+    "key": "organizationInfo",
+    "title": "Organization",
+    "label": "View All Products",
+    "href": "/home",
+    "summary": {
+      "label": "Total Amount",
+      "value": "$30, 000.0 USD"
+    },
+    "data": {
+      "purchases": [
+        {
+          "id": 1,
+          "initials": "CR",
+          "Description": "AI-F-Washer1",
+          "Justification": null,
+          "DocumentStatus": "Approved",
+          "DocumentStatusCode": "APPROVED",
+          "SubmissionDate": "2018-01-29T09:41:19.523+00:00"
+        },
+        {
+          "id": 2,
+          "initials": "CR",
+          "Description": "AI-F-Bolt1",
+          "Justification": null,
+          "DocumentStatus": "Approved",
+          "DocumentStatusCode": "APPROVED",
+          "SubmissionDate": "2018-01-17T22:49:55.437+00:00"
+        },
+        {
+          "id": 3,
+          "initials": "CR",
+          "Description": "Magic Cube 3x3x3 stickerless, bright colors, magnetized.",
+          "Justification": null,
+          "DocumentStatus": "Approved",
+          "DocumentStatusCode": "APPROVED",
+          "SubmissionDate": "2019-01-14T12:33:55.746+00:00"
+        },
+        {
+          "id": 4,
+          "initials": "CR",
+          "Description": "Printer Upgrade",
+          "Justification": null,
+          "DocumentStatus": "Approved",
+          "DocumentStatusCode": "APPROVED",
+          "SubmissionDate": "2019-01-14T13:44:25.179+00:00"
+        },
+        {
+          "id": 5,
+          "initials": "CR",
+          "Description": "Sheraton Hotel",
+          "Justification": null,
+          "DocumentStatus": "Approved",
+          "DocumentStatusCode": "APPROVED",
+          "SubmissionDate": "2019-01-14T13:44:25.179+00:00"
+        }
+      ]
+    }
+  },
+  "activityInfo": {
+    "key": "activityInfo",
+    "title": "Activity",
+    "label": "View All Products",
+    "href": "/home",
+    "summary": {
+      "label": "Total Activities",
+      "value": "6"
+    },
+    "data": {
+      "pendingActivities": [
+        {
+          "id": 1,
+          "Description": "Schedule Meeting",
+          "Justification": "Release Meeting"
+        },
+        {
+          "id": 2,
+          "Description": "Merge Request",
+          "Justification": "Merge AskOracle MR"
+        },
+        {
+          "id": 3,
+          "Description": "Schedule Meeting",
+          "Justification": "Release meeting"
+        },
+        {
+          "id": 4,
+          "Description": "Merge Request",
+          "Justification": "2104: translation"
+        },
+        {
+          "id": 5,
+          "Description": "Purchase",
+          "Justification": "Office Supplies"
+        },
+        {
+          "id": 6,
+          "Description": "Followed up with Tom",
+          "Justification": "Completed by Mat Hopper"
+        },
+        {
+          "id": 7,
+          "Description": "Backport MR",
+          "Justification": "PBI 1234"
+        }
+      ],
+      "pinnedActivities": [
+        {
+          "id": 1,
+          "Description": "Purchase",
+          "Justification": "Tshirts for all the team members."
+        },
+        {
+          "id": 2,
+          "Description": "Release",
+          "Justification": "RAPID 14.0.0"
+        },
+        {
+          "id": 6,
+          "Description": "SR #18579 Created",
+          "Justification": "Oct 20, 2020"
+        }
+      ]
+    }
+  },
+  "aboutMeInfo": {
+    "key": "aboutMeInfo",
+    "title": "About Me",
+    "summary": {
+      "label": "Terrence",
+      "value": "Schreiber"
+    },
+    "data": {
+      "biography": [
+        {
+          "id": 1,
+          "shortDescription": "Bio",
+          "longDescription": "My goal is to help inspire and ensure strategic alignment between the organization's goal and the development of marketing campaigns to meet those objectives."
+        },
+        {
+          "id": 1,
+          "shortDescription": "Interest",
+          "longDescription": "I like cooking, opera, dogs, team sports, volunteering, scuplture and wind surfing."
+        }
+      ],
+      "experience": [
+        {
+          "id": 1,
+          "shortDescription": "Experties",
+          "longDescription": "I am an expert in Market Immersion, Quantitative Reasoning, Digital Marketing, Presentation and Strategic Creativity. Innovation . Content Marketing."
+        }
+      ]
+    }
+  },
+  "experienceInfo": {
+    "key": "experienceInfo",
+    "title": "Experience",
+    "summary": {
+      "label": "My Patent Page",
+      "value": "ww.patent.com/lorumipsum"
+    }
+  },
+  "recommendationInfo": {
+    "key": "recommendationInfo",
+    "title": "Recommendation",
+    "data": {
+      "record1": [
+        {
+          "id": 1,
+          "initials": "RC",
+          "Description": "recommendationInfo.User1",
+          "Justification": "recommendationInfo.record1"
+        }
+      ],
+      "record2": [
+        {
+          "id": 2,
+          "initials": "GS",
+          "Description": "recommendationInfo.User2",
+          "Justification": "recommendationInfo.record2"
+        }
+      ]
+    }
+  }
+}

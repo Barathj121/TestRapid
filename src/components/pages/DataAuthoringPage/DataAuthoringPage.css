@@ -1,0 +1,20 @@
+.grid-view {
+  width: 100%;
+  min-height: 25rem;
+  height: 100%;
+}
+
+.oj-sp-data-authoring-drawer-end-slot template,
+.oj-sp-data-authoring-drawer-end-slot template > :first-child {
+  height: 100%;
+  width: 100%;
+}
+
+.oj-sp-data-authoring-drawer-end-slot div[slot='configuration'] {
+  height: 100%;
+}
+
+.oj-sp-internal-dynamic-component-dynamic-section template > :first-child {
+  height: 100%;
+  width: 100%;
+}

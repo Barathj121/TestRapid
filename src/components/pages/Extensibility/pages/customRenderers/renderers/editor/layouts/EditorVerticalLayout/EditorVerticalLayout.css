@@ -1,0 +1,21 @@
+.gbu-editor-block {
+  padding: 20px;
+  border: 1px dotted #227e9e;
+}
+
+.gbu-editor-title {
+  font-size: 1.1em;
+}
+
+.gbu-editor-icon {
+  position: relative;
+  top: 3px;
+}
+
+.gbu-extensibility__editor__vertical-layout__item__display {
+  position: relative;
+}
+
+.gbu-extensibility__editor__vertical-layout__item__padding {
+  padding: 10px 0;
+}
